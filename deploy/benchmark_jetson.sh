@@ -3,6 +3,8 @@
 #   bash deploy/benchmark_jetson.sh <model.onnx> <name> <fp32|fp16|int8|mixed> [batch]
 #   mixed = INT8 with the layers listed in LAYER_PRECISIONS kept in FP16 (TinyFeeder's QAT precision map,
 #           written by `run_pipeline.py --stages export` as <run>/trt_layer_precisions.txt)
+# Timing: 2,000 ms of warm-up inferences (trtexec counts warm-up in milliseconds, not runs), then exactly
+# 1,000 timed inferences; the median is reported.
 # Writes <out>/<name>_<prec>_b<batch>.{build,trtexec,tegrastats}.log; OUT defaults to ./jetson_results.
 # INT8 engines are built without calibration data: TensorRT then uses placeholder scales, which is valid for
 # timing and power but NOT for accuracy (accuracy is measured on the training machine, Section 4).
