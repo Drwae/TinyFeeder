@@ -3,6 +3,7 @@
 #   bash deploy/benchmark_jetson.sh <model.onnx> <name> <fp32|fp16|int8|mixed> [batch]
 #   mixed = INT8 with the layers listed in LAYER_PRECISIONS kept in FP16 (TinyFeeder's QAT precision map,
 #           written by `run_pipeline.py --stages export` as <run>/trt_layer_precisions.txt)
+# Power: mean VDD_IN from tegrastats over POWER_S (default 30) s of continuous inference, in a separate run.
 # Timing: 2,000 ms of warm-up inferences (trtexec counts warm-up in milliseconds, not runs), then exactly
 # 1,000 timed inferences; the median is reported.
 # Writes <out>/<name>_<prec>_b<batch>.{build,trtexec,tegrastats}.log; OUT defaults to ./jetson_results.
@@ -22,10 +23,16 @@ case "$PREC" in
   *) echo "unknown precision $PREC"; exit 1 ;;
 esac
 TAG="${NAME}_${PREC}_b${B}"
-"$TRTEXEC" --onnx="$ONNX" --saveEngine="$OUT/$TAG.engine" --minShapes="$SH" --optShapes="$SH" --maxShapes="$SH" \
-           "${FLAGS[@]}" > "$OUT/$TAG.build.log" 2>&1
-tegrastats --interval 100 > "$OUT/$TAG.tegrastats.log" & TP=$!
+[ -s "$OUT/$TAG.engine" ] || "$TRTEXEC" --onnx="$ONNX" --saveEngine="$OUT/$TAG.engine" --minShapes="$SH" --optShapes="$SH" \
+           --maxShapes="$SH" "${FLAGS[@]}" > "$OUT/$TAG.build.log" 2>&1
+# 1) latency: 2,000 ms warm-up, then exactly 1,000 timed inferences (no power logging, nothing else running)
 "$TRTEXEC" --loadEngine="$OUT/$TAG.engine" --shapes="$SH" --warmUp=2000 --iterations=1000 --duration=0 \
            --percentile=50,95,99 --useSpinWait > "$OUT/$TAG.trtexec.log" 2>&1
-kill $TP; wait $TP 2>/dev/null || true
+# 2) power: tegrastats (100 ms) over POWER_S seconds of continuous inference after a 5 s warm-up; a sub-millisecond
+#    model finishes 1,000 inferences in about a second, too short for a stable power reading
+POWER_S=${POWER_S:-30}
+"$TRTEXEC" --loadEngine="$OUT/$TAG.engine" --shapes="$SH" --warmUp=5000 --duration="$POWER_S" --useSpinWait \
+           > "$OUT/$TAG.power.trtexec.log" 2>&1 & TR=$!
+sleep 6; tegrastats --interval 100 > "$OUT/$TAG.tegrastats.log" & TP=$!
+wait $TR; kill $TP; wait $TP 2>/dev/null || true
 echo "done: $OUT/$TAG"
