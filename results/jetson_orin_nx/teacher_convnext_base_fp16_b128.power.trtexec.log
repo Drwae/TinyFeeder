@@ -1,0 +1,105 @@
+&&&& RUNNING TensorRT.trtexec [TensorRT v100300] # /usr/src/tensorrt/bin/trtexec --loadEngine=jetson_results/teacher_convnext_base_fp16_b128.engine --shapes=frame:128x3x224x224,mel:128x1x128x128 --warmUp=5000 --duration=30 --useSpinWait
+[12/09/2026-03:10:53] [I] === Model Options ===
+[12/09/2026-03:10:53] [I] Format: *
+[12/09/2026-03:10:53] [I] Model: 
+[12/09/2026-03:10:53] [I] Output:
+[12/09/2026-03:10:53] [I] 
+[12/09/2026-03:10:53] [I] === System Options ===
+[12/09/2026-03:10:53] [I] Device: 0
+[12/09/2026-03:10:53] [I] DLACore: 
+[12/09/2026-03:10:53] [I] Plugins:
+[12/09/2026-03:10:53] [I] setPluginsToSerialize:
+[12/09/2026-03:10:53] [I] dynamicPlugins:
+[12/09/2026-03:10:53] [I] ignoreParsedPluginLibs: 0
+[12/09/2026-03:10:53] [I] 
+[12/09/2026-03:10:53] [I] === Inference Options ===
+[12/09/2026-03:10:53] [I] Batch: Explicit
+[12/09/2026-03:10:53] [I] Input inference shape : mel=128x1x128x128
+[12/09/2026-03:10:53] [I] Input inference shape : frame=128x3x224x224
+[12/09/2026-03:10:53] [I] Iterations: 10
+[12/09/2026-03:10:53] [I] Duration: 30s (+ 5000ms warm up)
+[12/09/2026-03:10:53] [I] Sleep time: 0ms
+[12/09/2026-03:10:53] [I] Idle time: 0ms
+[12/09/2026-03:10:53] [I] Inference Streams: 1
+[12/09/2026-03:10:53] [I] ExposeDMA: Disabled
+[12/09/2026-03:10:53] [I] Data transfers: Enabled
+[12/09/2026-03:10:53] [I] Spin-wait: Enabled
+[12/09/2026-03:10:53] [I] Multithreading: Disabled
+[12/09/2026-03:10:53] [I] CUDA Graph: Disabled
+[12/09/2026-03:10:53] [I] Separate profiling: Disabled
+[12/09/2026-03:10:53] [I] Time Deserialize: Disabled
+[12/09/2026-03:10:53] [I] Time Refit: Disabled
+[12/09/2026-03:10:53] [I] NVTX verbosity: 0
+[12/09/2026-03:10:53] [I] Persistent Cache Ratio: 0
+[12/09/2026-03:10:53] [I] Optimization Profile Index: 0
+[12/09/2026-03:10:53] [I] Weight Streaming Budget: 100.000000%
+[12/09/2026-03:10:53] [I] Inputs:
+[12/09/2026-03:10:53] [I] Debug Tensor Save Destinations:
+[12/09/2026-03:10:53] [I] === Reporting Options ===
+[12/09/2026-03:10:53] [I] Verbose: Disabled
+[12/09/2026-03:10:53] [I] Averages: 10 inferences
+[12/09/2026-03:10:53] [I] Percentiles: 90,95,99
+[12/09/2026-03:10:53] [I] Dump refittable layers:Disabled
+[12/09/2026-03:10:53] [I] Dump output: Disabled
+[12/09/2026-03:10:53] [I] Profile: Disabled
+[12/09/2026-03:10:53] [I] Export timing to JSON file: 
+[12/09/2026-03:10:53] [I] Export output to JSON file: 
+[12/09/2026-03:10:53] [I] Export profile to JSON file: 
+[12/09/2026-03:10:53] [I] 
+[12/09/2026-03:10:53] [I] === Device Information ===
+[12/09/2026-03:10:53] [I] Available Devices: 
+[12/09/2026-03:10:53] [I]   Device 0: "Orin" UUID: GPU-9681d60e-09f7-513e-9562-043b855f137a
+[12/09/2026-03:10:53] [I] Selected Device: Orin
+[12/09/2026-03:10:53] [I] Selected Device ID: 0
+[12/09/2026-03:10:53] [I] Selected Device UUID: GPU-9681d60e-09f7-513e-9562-043b855f137a
+[12/09/2026-03:10:53] [I] Compute Capability: 8.7
+[12/09/2026-03:10:53] [I] SMs: 8
+[12/09/2026-03:10:53] [I] Device Global Memory: 15642 MiB
+[12/09/2026-03:10:53] [I] Shared Memory per SM: 164 KiB
+[12/09/2026-03:10:53] [I] Memory Bus Width: 256 bits (ECC disabled)
+[12/09/2026-03:10:53] [I] Application Compute Clock Rate: 1.173 GHz
+[12/09/2026-03:10:53] [I] Application Memory Clock Rate: 1.173 GHz
+[12/09/2026-03:10:53] [I] 
+[12/09/2026-03:10:53] [I] Note: The application clock rates do not reflect the actual clock rates that the GPU is currently running at.
+[12/09/2026-03:10:53] [I] 
+[12/09/2026-03:10:53] [I] TensorRT version: 10.3.0
+[12/09/2026-03:10:53] [I] Loading standard plugins
+[12/09/2026-03:10:53] [I] [TRT] Loaded engine size: 172 MiB
+[12/09/2026-03:10:53] [I] Engine deserialized in 0.115894 sec.
+[12/09/2026-03:10:53] [I] [TRT] [MS] Running engine with multi stream info
+[12/09/2026-03:10:53] [I] [TRT] [MS] Number of aux streams is 1
+[12/09/2026-03:10:53] [I] [TRT] [MS] Number of total worker streams is 2
+[12/09/2026-03:10:53] [I] [TRT] [MS] The main stream provided by execute/enqueue calls is the first worker stream
+[12/09/2026-03:10:54] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +1298, now: CPU 0, GPU 1467 (MiB)
+[12/09/2026-03:10:54] [I] Setting persistentCacheLimit to 0 bytes.
+[12/09/2026-03:10:54] [I] Created execution context with device memory size: 1298.5 MiB
+[12/09/2026-03:10:54] [I] Using random values for input frame
+[12/09/2026-03:10:54] [I] Input binding for frame with dimensions 128x3x224x224 is created.
+[12/09/2026-03:10:54] [I] Using random values for input mel
+[12/09/2026-03:10:54] [I] Input binding for mel with dimensions 128x1x128x128 is created.
+[12/09/2026-03:10:54] [I] Output binding for logits with dimensions 128x4 is created.
+[12/09/2026-03:10:54] [I] Starting inference
+[12/09/2026-03:11:31] [I] Warmup completed 7 queries over 5000 ms
+[12/09/2026-03:11:31] [I] Timing trace has 42 queries over 32.2606 s
+[12/09/2026-03:11:31] [I] 
+[12/09/2026-03:11:31] [I] === Trace details ===
+[12/09/2026-03:11:31] [I] Trace averages of 10 runs:
+[12/09/2026-03:11:31] [I] Average on 10 runs - GPU latency: 750.372 ms - Host latency: 756.652 ms (enqueue 4.23599 ms)
+[12/09/2026-03:11:31] [I] Average on 10 runs - GPU latency: 756.916 ms - Host latency: 763.372 ms (enqueue 4.68818 ms)
+[12/09/2026-03:11:31] [I] Average on 10 runs - GPU latency: 747.301 ms - Host latency: 753.631 ms (enqueue 4.33066 ms)
+[12/09/2026-03:11:31] [I] Average on 10 runs - GPU latency: 747.723 ms - Host latency: 753.995 ms (enqueue 4.14258 ms)
+[12/09/2026-03:11:31] [I] 
+[12/09/2026-03:11:31] [I] === Performance summary ===
+[12/09/2026-03:11:31] [I] Throughput: 1.3019 qps
+[12/09/2026-03:11:31] [I] Latency: min = 748.037 ms, max = 788.114 ms, mean = 756.721 ms, median = 753.598 ms, percentile(90%) = 776.289 ms, percentile(95%) = 784.2 ms, percentile(99%) = 788.114 ms
+[12/09/2026-03:11:31] [I] Enqueue Time: min = 3.67871 ms, max = 5.10156 ms, mean = 4.34546 ms, median = 4.33765 ms, percentile(90%) = 4.7168 ms, percentile(95%) = 4.87695 ms, percentile(99%) = 5.10156 ms
+[12/09/2026-03:11:31] [I] H2D Latency: min = 6.19922 ms, max = 6.89258 ms, mean = 6.32866 ms, median = 6.31445 ms, percentile(90%) = 6.39453 ms, percentile(95%) = 6.46875 ms, percentile(99%) = 6.89258 ms
+[12/09/2026-03:11:31] [I] GPU Compute Time: min = 741.795 ms, max = 781.216 ms, mean = 750.387 ms, median = 747.288 ms, percentile(90%) = 769.997 ms, percentile(95%) = 777.729 ms, percentile(99%) = 781.216 ms
+[12/09/2026-03:11:31] [I] D2H Latency: min = 0 ms, max = 0.0078125 ms, mean = 0.00497582 ms, median = 0.00537109 ms, percentile(90%) = 0.00683594 ms, percentile(95%) = 0.0078125 ms, percentile(99%) = 0.0078125 ms
+[12/09/2026-03:11:31] [I] Total Host Walltime: 32.2606 s
+[12/09/2026-03:11:31] [I] Total GPU Compute Time: 31.5163 s
+[12/09/2026-03:11:31] [W] * GPU compute time is unstable, with coefficient of variance = 1.33833%.
+[12/09/2026-03:11:31] [W]   If not already in use, locking GPU clock frequency or adding --useSpinWait may improve the stability.
+[12/09/2026-03:11:31] [I] Explanations of the performance metrics are printed in the verbose logs.
+[12/09/2026-03:11:31] [I] 
+&&&& PASSED TensorRT.trtexec [TensorRT v100300] # /usr/src/tensorrt/bin/trtexec --loadEngine=jetson_results/teacher_convnext_base_fp16_b128.engine --shapes=frame:128x3x224x224,mel:128x1x128x128 --warmUp=5000 --duration=30 --useSpinWait

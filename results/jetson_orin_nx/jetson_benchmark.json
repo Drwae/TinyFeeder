@@ -1,0 +1,2004 @@
+{
+  "_idle_power_w": 7.917270175438596,
+  "baseline_efficientnet_b0_fp16_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 1.81641,
+    "latency_ms_mean": 1.83101,
+    "latency_ms_median": 1.83105,
+    "clips_per_s": 546.1347314382458,
+    "latency_ms_p95": 1.83789,
+    "latency_ms_p99": 1.84277
+  },
+  "baseline_efficientnet_b0_fp16_b1": {
+    "batch": 1,
+    "latency_ms_min": 1.83447,
+    "latency_ms_mean": 1.84501,
+    "latency_ms_median": 1.84497,
+    "clips_per_s": 542.0142332937663,
+    "latency_ms_p95": 1.85107,
+    "latency_ms_p99": 1.85327,
+    "power_w_total": 17.253404332129964,
+    "power_w_above_idle": 9.336134156691369
+  },
+  "baseline_efficientnet_b0_fp16_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 125.137,
+    "latency_ms_mean": 126.644,
+    "latency_ms_median": 126.585,
+    "clips_per_s": 7.899830153651697,
+    "latency_ms_p95": 127.262,
+    "latency_ms_p99": 127.459
+  },
+  "baseline_efficientnet_b0_fp16_b128": {
+    "batch": 128,
+    "latency_ms_min": 125.281,
+    "latency_ms_mean": 126.901,
+    "latency_ms_median": 126.828,
+    "clips_per_s": 1009.2408616393856,
+    "latency_ms_p95": 127.496,
+    "latency_ms_p99": 127.799,
+    "power_w_total": 26.301243816254416,
+    "power_w_above_idle": 18.38397364081582
+  },
+  "baseline_efficientnet_b0_fp16_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 31.8203,
+    "latency_ms_mean": 32.2604,
+    "latency_ms_median": 32.2305,
+    "clips_per_s": 31.026512154636137,
+    "latency_ms_p95": 32.582,
+    "latency_ms_p99": 32.7461
+  },
+  "baseline_efficientnet_b0_fp16_b32": {
+    "batch": 32,
+    "latency_ms_min": 31.8203,
+    "latency_ms_mean": 32.2876,
+    "latency_ms_median": 32.2373,
+    "clips_per_s": 992.6389616996462,
+    "latency_ms_p95": 32.7012,
+    "latency_ms_p99": 32.8228,
+    "power_w_total": 25.679082437275984,
+    "power_w_above_idle": 17.761812261837388
+  },
+  "baseline_efficientnet_b0_fp16_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 8.66016,
+    "latency_ms_mean": 8.80724,
+    "latency_ms_median": 8.80078,
+    "clips_per_s": 113.62629221500822,
+    "latency_ms_p95": 8.87793,
+    "latency_ms_p99": 8.96484
+  },
+  "baseline_efficientnet_b0_fp16_b8": {
+    "batch": 8,
+    "latency_ms_min": 8.66016,
+    "latency_ms_mean": 8.77558,
+    "latency_ms_median": 8.7749,
+    "clips_per_s": 911.6913013253711,
+    "latency_ms_p95": 8.79297,
+    "latency_ms_p99": 8.80713,
+    "power_w_total": 23.67297122302158,
+    "power_w_above_idle": 15.755701047582985
+  },
+  "baseline_efficientnet_b0_fp32_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 2.79297,
+    "latency_ms_mean": 2.82464,
+    "latency_ms_median": 2.82227,
+    "clips_per_s": 354.32471025096817,
+    "latency_ms_p95": 2.8457,
+    "latency_ms_p99": 2.87207
+  },
+  "baseline_efficientnet_b0_fp32_b1": {
+    "batch": 1,
+    "latency_ms_min": 2.80908,
+    "latency_ms_mean": 2.83051,
+    "latency_ms_median": 2.83057,
+    "clips_per_s": 353.28573396877664,
+    "latency_ms_p95": 2.83667,
+    "latency_ms_p99": 2.83984,
+    "power_w_total": 19.06853429602888,
+    "power_w_above_idle": 11.151264120590284
+  },
+  "baseline_efficientnet_b0_fp32_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 238.934,
+    "latency_ms_mean": 240.539,
+    "latency_ms_median": 240.387,
+    "clips_per_s": 4.159958733209367,
+    "latency_ms_p95": 242.074,
+    "latency_ms_p99": 242.711
+  },
+  "baseline_efficientnet_b0_fp32_b128": {
+    "batch": 128,
+    "latency_ms_min": 235.396,
+    "latency_ms_mean": 236.546,
+    "latency_ms_median": 236.234,
+    "clips_per_s": 541.8356375458231,
+    "latency_ms_p95": 239.293,
+    "latency_ms_p99": 240.172,
+    "power_w_total": 26.16264236111111,
+    "power_w_above_idle": 18.245372185672515
+  },
+  "baseline_efficientnet_b0_fp32_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 59.0762,
+    "latency_ms_mean": 59.278,
+    "latency_ms_median": 59.1348,
+    "clips_per_s": 16.910516311884034,
+    "latency_ms_p95": 60.1836,
+    "latency_ms_p99": 60.4712
+  },
+  "baseline_efficientnet_b0_fp32_b32": {
+    "batch": 32,
+    "latency_ms_min": 58.8438,
+    "latency_ms_mean": 59.1852,
+    "latency_ms_median": 59.1019,
+    "clips_per_s": 541.437754116196,
+    "latency_ms_p95": 59.9492,
+    "latency_ms_p99": 60.2773,
+    "power_w_total": 26.051260714285714,
+    "power_w_above_idle": 18.13399053884712
+  },
+  "baseline_efficientnet_b0_fp32_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 15.8242,
+    "latency_ms_mean": 15.9316,
+    "latency_ms_median": 15.9082,
+    "clips_per_s": 62.86066305427389,
+    "latency_ms_p95": 16.1348,
+    "latency_ms_p99": 16.373
+  },
+  "baseline_efficientnet_b0_fp32_b8": {
+    "batch": 8,
+    "latency_ms_min": 15.791,
+    "latency_ms_mean": 15.9334,
+    "latency_ms_median": 15.8857,
+    "clips_per_s": 503.59757517767554,
+    "latency_ms_p95": 16.2656,
+    "latency_ms_p99": 16.4141,
+    "power_w_total": 24.433895683453237,
+    "power_w_above_idle": 16.51662550801464
+  },
+  "baseline_efficientnet_b0_int8_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 1.41797,
+    "latency_ms_mean": 1.42889,
+    "latency_ms_median": 1.42969,
+    "clips_per_s": 699.4523288265289,
+    "latency_ms_p95": 1.43359,
+    "latency_ms_p99": 1.43555
+  },
+  "baseline_efficientnet_b0_int8_b1": {
+    "batch": 1,
+    "latency_ms_min": 1.41724,
+    "latency_ms_mean": 1.42846,
+    "latency_ms_median": 1.42847,
+    "clips_per_s": 700.0497035289505,
+    "latency_ms_p95": 1.43262,
+    "latency_ms_p99": 1.43457,
+    "power_w_total": 14.393909747292419,
+    "power_w_above_idle": 6.4766395718538226
+  },
+  "baseline_efficientnet_b0_int8_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 59.9062,
+    "latency_ms_mean": 60.9915,
+    "latency_ms_median": 60.9485,
+    "clips_per_s": 16.407294683216158,
+    "latency_ms_p95": 61.4277,
+    "latency_ms_p99": 61.791
+  },
+  "baseline_efficientnet_b0_int8_b128": {
+    "batch": 128,
+    "latency_ms_min": 59.918,
+    "latency_ms_mean": 61.0131,
+    "latency_ms_median": 60.959,
+    "clips_per_s": 2099.7719778867763,
+    "latency_ms_p95": 61.4961,
+    "latency_ms_p99": 61.8574,
+    "power_w_total": 26.34409608540925,
+    "power_w_above_idle": 18.426825909970656
+  },
+  "baseline_efficientnet_b0_int8_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 16.2969,
+    "latency_ms_mean": 16.58,
+    "latency_ms_median": 16.5664,
+    "clips_per_s": 60.36314467838516,
+    "latency_ms_p95": 16.7188,
+    "latency_ms_p99": 16.8213
+  },
+  "baseline_efficientnet_b0_int8_b32": {
+    "batch": 32,
+    "latency_ms_min": 16.2773,
+    "latency_ms_mean": 16.5752,
+    "latency_ms_median": 16.5498,
+    "clips_per_s": 1933.5581094635584,
+    "latency_ms_p95": 16.7607,
+    "latency_ms_p99": 16.8545,
+    "power_w_total": 24.684312949640287,
+    "power_w_above_idle": 16.76704277420169
+  },
+  "baseline_efficientnet_b0_int8_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 4.86328,
+    "latency_ms_mean": 4.94689,
+    "latency_ms_median": 4.94531,
+    "clips_per_s": 202.2117925873201,
+    "latency_ms_p95": 4.9668,
+    "latency_ms_p99": 4.99023
+  },
+  "baseline_efficientnet_b0_int8_b8": {
+    "batch": 8,
+    "latency_ms_min": 4.89844,
+    "latency_ms_mean": 4.97705,
+    "latency_ms_median": 4.97656,
+    "clips_per_s": 1607.5361293745077,
+    "latency_ms_p95": 4.99609,
+    "latency_ms_p99": 5.00122,
+    "power_w_total": 21.268696750902528,
+    "power_w_above_idle": 13.351426575463933
+  },
+  "baseline_mobilenet_v3_large_fp16_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 1.10156,
+    "latency_ms_mean": 1.11777,
+    "latency_ms_median": 1.11719,
+    "clips_per_s": 895.1028920774444,
+    "latency_ms_p95": 1.12305,
+    "latency_ms_p99": 1.125
+  },
+  "baseline_mobilenet_v3_large_fp16_b1": {
+    "batch": 1,
+    "latency_ms_min": 1.10425,
+    "latency_ms_mean": 1.11328,
+    "latency_ms_median": 1.11279,
+    "clips_per_s": 898.6421517087681,
+    "latency_ms_p95": 1.11914,
+    "latency_ms_p99": 1.12402,
+    "power_w_total": 16.177837545126355,
+    "power_w_above_idle": 8.26056736968776
+  },
+  "baseline_mobilenet_v3_large_fp16_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 62.3008,
+    "latency_ms_mean": 63.601,
+    "latency_ms_median": 63.5371,
+    "clips_per_s": 15.73883605011875,
+    "latency_ms_p95": 64.2246,
+    "latency_ms_p99": 64.5039
+  },
+  "baseline_mobilenet_v3_large_fp16_b128": {
+    "batch": 128,
+    "latency_ms_min": 62.1328,
+    "latency_ms_mean": 63.6075,
+    "latency_ms_median": 63.5233,
+    "clips_per_s": 2015.00866611149,
+    "latency_ms_p95": 64.2969,
+    "latency_ms_p99": 64.748,
+    "power_w_total": 27.24982206405694,
+    "power_w_above_idle": 19.332551888618344
+  },
+  "baseline_mobilenet_v3_large_fp16_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 16.0625,
+    "latency_ms_mean": 16.4965,
+    "latency_ms_median": 16.4609,
+    "clips_per_s": 60.75001974375642,
+    "latency_ms_p95": 16.7441,
+    "latency_ms_p99": 16.8579
+  },
+  "baseline_mobilenet_v3_large_fp16_b32": {
+    "batch": 32,
+    "latency_ms_min": 16.0781,
+    "latency_ms_mean": 16.4353,
+    "latency_ms_median": 16.4355,
+    "clips_per_s": 1947.0049587782541,
+    "latency_ms_p95": 16.458,
+    "latency_ms_p99": 16.4688,
+    "power_w_total": 26.245262589928057,
+    "power_w_above_idle": 18.32799241448946
+  },
+  "baseline_mobilenet_v3_large_fp16_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 4.51172,
+    "latency_ms_mean": 4.59129,
+    "latency_ms_median": 4.58887,
+    "clips_per_s": 217.9185725461824,
+    "latency_ms_p95": 4.62891,
+    "latency_ms_p99": 4.67383
+  },
+  "baseline_mobilenet_v3_large_fp16_b8": {
+    "batch": 8,
+    "latency_ms_min": 4.51172,
+    "latency_ms_mean": 4.60726,
+    "latency_ms_median": 4.59558,
+    "clips_per_s": 1740.8031195191902,
+    "latency_ms_p95": 4.67676,
+    "latency_ms_p99": 4.70825,
+    "power_w_total": 23.42334296028881,
+    "power_w_above_idle": 15.506072784850215
+  },
+  "baseline_mobilenet_v3_large_fp32_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 1.51953,
+    "latency_ms_mean": 1.53341,
+    "latency_ms_median": 1.5332,
+    "clips_per_s": 652.2306287503261,
+    "latency_ms_p95": 1.54004,
+    "latency_ms_p99": 1.54492
+  },
+  "baseline_mobilenet_v3_large_fp32_b1": {
+    "batch": 1,
+    "latency_ms_min": 1.51196,
+    "latency_ms_mean": 1.52837,
+    "latency_ms_median": 1.52856,
+    "clips_per_s": 654.2104987700843,
+    "latency_ms_p95": 1.53394,
+    "latency_ms_p99": 1.53662,
+    "power_w_total": 17.995353790613716,
+    "power_w_above_idle": 10.078083615175121
+  },
+  "baseline_mobilenet_v3_large_fp32_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 106.256,
+    "latency_ms_mean": 106.943,
+    "latency_ms_median": 106.697,
+    "clips_per_s": 9.372334742307656,
+    "latency_ms_p95": 108.52,
+    "latency_ms_p99": 108.887
+  },
+  "baseline_mobilenet_v3_large_fp32_b128": {
+    "batch": 128,
+    "latency_ms_min": 105.367,
+    "latency_ms_mean": 106.576,
+    "latency_ms_median": 106.398,
+    "clips_per_s": 1203.0301321453412,
+    "latency_ms_p95": 108.031,
+    "latency_ms_p99": 108.543,
+    "power_w_total": 27.071180212014134,
+    "power_w_above_idle": 19.15391003657554
+  },
+  "baseline_mobilenet_v3_large_fp32_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 26.6641,
+    "latency_ms_mean": 26.9365,
+    "latency_ms_median": 26.8906,
+    "clips_per_s": 37.18771615360014,
+    "latency_ms_p95": 27.3789,
+    "latency_ms_p99": 27.6768
+  },
+  "baseline_mobilenet_v3_large_fp32_b32": {
+    "batch": 32,
+    "latency_ms_min": 26.6309,
+    "latency_ms_mean": 26.9312,
+    "latency_ms_median": 26.8789,
+    "clips_per_s": 1190.524909873544,
+    "latency_ms_p95": 27.4199,
+    "latency_ms_p99": 27.6816,
+    "power_w_total": 26.383827956989247,
+    "power_w_above_idle": 18.46655778155065
+  },
+  "baseline_mobilenet_v3_large_fp32_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 7.44922,
+    "latency_ms_mean": 7.53499,
+    "latency_ms_median": 7.52051,
+    "clips_per_s": 132.9697055119932,
+    "latency_ms_p95": 7.64844,
+    "latency_ms_p99": 7.74609
+  },
+  "baseline_mobilenet_v3_large_fp32_b8": {
+    "batch": 8,
+    "latency_ms_min": 7.44824,
+    "latency_ms_mean": 7.51487,
+    "latency_ms_median": 7.5144,
+    "clips_per_s": 1064.6225912913872,
+    "latency_ms_p95": 7.52832,
+    "latency_ms_p99": 7.54102,
+    "power_w_total": 24.20295306859206,
+    "power_w_above_idle": 16.285682893153464
+  },
+  "baseline_mobilenet_v3_large_int8_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 0.992188,
+    "latency_ms_mean": 1.00674,
+    "latency_ms_median": 1.00684,
+    "clips_per_s": 993.2064677605181,
+    "latency_ms_p95": 1.01172,
+    "latency_ms_p99": 1.01367
+  },
+  "baseline_mobilenet_v3_large_int8_b1": {
+    "batch": 1,
+    "latency_ms_min": 0.992676,
+    "latency_ms_mean": 1.00061,
+    "latency_ms_median": 1.00049,
+    "clips_per_s": 999.5102399824085,
+    "latency_ms_p95": 1.00464,
+    "latency_ms_p99": 1.00757,
+    "power_w_total": 14.15910108303249,
+    "power_w_above_idle": 6.2418309075938945
+  },
+  "baseline_mobilenet_v3_large_int8_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 39.2539,
+    "latency_ms_mean": 40.8272,
+    "latency_ms_median": 40.7812,
+    "clips_per_s": 24.521102861122284,
+    "latency_ms_p95": 41.2578,
+    "latency_ms_p99": 41.7051
+  },
+  "baseline_mobilenet_v3_large_int8_b128": {
+    "batch": 128,
+    "latency_ms_min": 39.6211,
+    "latency_ms_mean": 40.8383,
+    "latency_ms_median": 40.7871,
+    "clips_per_s": 3138.247141865933,
+    "latency_ms_p95": 41.3359,
+    "latency_ms_p99": 41.6328,
+    "power_w_total": 25.71626785714286,
+    "power_w_above_idle": 17.798997681704265
+  },
+  "baseline_mobilenet_v3_large_int8_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 10.6914,
+    "latency_ms_mean": 11.0736,
+    "latency_ms_median": 11.0625,
+    "clips_per_s": 90.3954802259887,
+    "latency_ms_p95": 11.168,
+    "latency_ms_p99": 11.3066
+  },
+  "baseline_mobilenet_v3_large_int8_b32": {
+    "batch": 32,
+    "latency_ms_min": 10.7168,
+    "latency_ms_mean": 11.0908,
+    "latency_ms_median": 11.0908,
+    "clips_per_s": 2885.2742813863742,
+    "latency_ms_p95": 11.1104,
+    "latency_ms_p99": 11.1226,
+    "power_w_total": 24.131564748201438,
+    "power_w_above_idle": 16.214294572762842
+  },
+  "baseline_mobilenet_v3_large_int8_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 3.19531,
+    "latency_ms_mean": 3.2872,
+    "latency_ms_median": 3.28516,
+    "clips_per_s": 304.3991769046257,
+    "latency_ms_p95": 3.30664,
+    "latency_ms_p99": 3.33594
+  },
+  "baseline_mobilenet_v3_large_int8_b8": {
+    "batch": 8,
+    "latency_ms_min": 3.22949,
+    "latency_ms_mean": 3.30315,
+    "latency_ms_median": 3.30078,
+    "clips_per_s": 2423.6695568926134,
+    "latency_ms_p95": 3.32812,
+    "latency_ms_p99": 3.35742,
+    "power_w_total": 20.656115523465704,
+    "power_w_above_idle": 12.738845348027109
+  },
+  "baseline_resnet18_fp16_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 0.78125,
+    "latency_ms_mean": 0.791087,
+    "latency_ms_median": 0.791016,
+    "clips_per_s": 1264.1969315412077,
+    "latency_ms_p95": 0.796875,
+    "latency_ms_p99": 0.800781
+  },
+  "baseline_resnet18_fp16_b1": {
+    "batch": 1,
+    "latency_ms_min": 0.783936,
+    "latency_ms_mean": 0.789942,
+    "latency_ms_median": 0.789795,
+    "clips_per_s": 1266.1513430700372,
+    "latency_ms_p95": 0.793701,
+    "latency_ms_p99": 0.795654,
+    "power_w_total": 22.811599277978342,
+    "power_w_above_idle": 14.894329102539746
+  },
+  "baseline_resnet18_fp16_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 49.0625,
+    "latency_ms_mean": 49.7896,
+    "latency_ms_median": 49.7373,
+    "clips_per_s": 20.105635006323222,
+    "latency_ms_p95": 50.2539,
+    "latency_ms_p99": 50.8379
+  },
+  "baseline_resnet18_fp16_b128": {
+    "batch": 128,
+    "latency_ms_min": 49.082,
+    "latency_ms_mean": 49.723,
+    "latency_ms_median": 49.6733,
+    "clips_per_s": 2576.8370533063035,
+    "latency_ms_p95": 50.1191,
+    "latency_ms_p99": 50.6367,
+    "power_w_total": 31.17417081850534,
+    "power_w_above_idle": 23.256900643066743
+  },
+  "baseline_resnet18_fp16_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 12.8633,
+    "latency_ms_mean": 13.0612,
+    "latency_ms_median": 13.0508,
+    "clips_per_s": 76.62365525485028,
+    "latency_ms_p95": 13.1543,
+    "latency_ms_p99": 13.2598
+  },
+  "baseline_resnet18_fp16_b32": {
+    "batch": 32,
+    "latency_ms_min": 12.8525,
+    "latency_ms_mean": 13.019,
+    "latency_ms_median": 13.0048,
+    "clips_per_s": 2460.629921259843,
+    "latency_ms_p95": 13.1338,
+    "latency_ms_p99": 13.2402,
+    "power_w_total": 30.240428057553956,
+    "power_w_above_idle": 22.32315788211536
+  },
+  "baseline_resnet18_fp16_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 3.65234,
+    "latency_ms_mean": 3.70468,
+    "latency_ms_median": 3.70215,
+    "clips_per_s": 270.11331253460827,
+    "latency_ms_p95": 3.73291,
+    "latency_ms_p99": 3.75977
+  },
+  "baseline_resnet18_fp16_b8": {
+    "batch": 8,
+    "latency_ms_min": 3.64307,
+    "latency_ms_mean": 3.69049,
+    "latency_ms_median": 3.69043,
+    "clips_per_s": 2167.7690675612325,
+    "latency_ms_p95": 3.7002,
+    "latency_ms_p99": 3.70605,
+    "power_w_total": 27.455884476534294,
+    "power_w_above_idle": 19.5386143010957
+  },
+  "baseline_resnet18_fp32_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 1.50781,
+    "latency_ms_mean": 1.52653,
+    "latency_ms_median": 1.52637,
+    "clips_per_s": 655.1491447027915,
+    "latency_ms_p95": 1.53516,
+    "latency_ms_p99": 1.54297
+  },
+  "baseline_resnet18_fp32_b1": {
+    "batch": 1,
+    "latency_ms_min": 1.51489,
+    "latency_ms_mean": 1.52501,
+    "latency_ms_median": 1.52515,
+    "clips_per_s": 655.6732124709044,
+    "latency_ms_p95": 1.53125,
+    "latency_ms_p99": 1.53345,
+    "power_w_total": 24.394371841155237,
+    "power_w_above_idle": 16.477101665716642
+  },
+  "baseline_resnet18_fp32_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 102.406,
+    "latency_ms_mean": 102.793,
+    "latency_ms_median": 102.747,
+    "clips_per_s": 9.732644262119575,
+    "latency_ms_p95": 103.273,
+    "latency_ms_p99": 103.885
+  },
+  "baseline_resnet18_fp32_b128": {
+    "batch": 128,
+    "latency_ms_min": 102.484,
+    "latency_ms_mean": 102.91,
+    "latency_ms_median": 102.872,
+    "clips_per_s": 1244.2647173186094,
+    "latency_ms_p95": 103.32,
+    "latency_ms_p99": 103.742,
+    "power_w_total": 29.66372084805654,
+    "power_w_above_idle": 21.746450672617943
+  },
+  "baseline_resnet18_fp32_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 27.1348,
+    "latency_ms_mean": 27.2631,
+    "latency_ms_median": 27.2539,
+    "clips_per_s": 36.69199637483076,
+    "latency_ms_p95": 27.3594,
+    "latency_ms_p99": 27.4863
+  },
+  "baseline_resnet18_fp32_b32": {
+    "batch": 32,
+    "latency_ms_min": 27.0605,
+    "latency_ms_mean": 27.2501,
+    "latency_ms_median": 27.2393,
+    "clips_per_s": 1174.773213702261,
+    "latency_ms_p95": 27.3574,
+    "latency_ms_p99": 27.4727,
+    "power_w_total": 28.780379928315412,
+    "power_w_above_idle": 20.863109752876817
+  },
+  "baseline_resnet18_fp32_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 7.56055,
+    "latency_ms_mean": 7.61928,
+    "latency_ms_median": 7.61719,
+    "clips_per_s": 131.28200819462296,
+    "latency_ms_p95": 7.64453,
+    "latency_ms_p99": 7.66992
+  },
+  "baseline_resnet18_fp32_b8": {
+    "batch": 8,
+    "latency_ms_min": 7.57031,
+    "latency_ms_mean": 7.62833,
+    "latency_ms_median": 7.62549,
+    "clips_per_s": 1049.11290946549,
+    "latency_ms_p95": 7.66772,
+    "latency_ms_p99": 7.69238,
+    "power_w_total": 26.774880866425992,
+    "power_w_above_idle": 18.857610690987396
+  },
+  "baseline_resnet18_int8_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 0.511719,
+    "latency_ms_mean": 0.519478,
+    "latency_ms_median": 0.519531,
+    "clips_per_s": 1924.8129563009716,
+    "latency_ms_p95": 0.523438,
+    "latency_ms_p99": 0.525391
+  },
+  "baseline_resnet18_int8_b1": {
+    "batch": 1,
+    "latency_ms_min": 0.513916,
+    "latency_ms_mean": 0.519248,
+    "latency_ms_median": 0.519287,
+    "clips_per_s": 1925.7173778661895,
+    "latency_ms_p95": 0.521973,
+    "latency_ms_p99": 0.523682,
+    "power_w_total": 18.377454873646208,
+    "power_w_above_idle": 10.460184698207613
+  },
+  "baseline_resnet18_int8_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 24.8516,
+    "latency_ms_mean": 25.208,
+    "latency_ms_median": 25.2012,
+    "clips_per_s": 39.68065012777169,
+    "latency_ms_p95": 25.291,
+    "latency_ms_p99": 25.3633
+  },
+  "baseline_resnet18_int8_b128": {
+    "batch": 128,
+    "latency_ms_min": 24.7676,
+    "latency_ms_mean": 25.2215,
+    "latency_ms_median": 25.2153,
+    "clips_per_s": 5076.283050370212,
+    "latency_ms_p95": 25.3081,
+    "latency_ms_p99": 25.3755,
+    "power_w_total": 28.918289285714287,
+    "power_w_above_idle": 21.001019110275692
+  },
+  "baseline_resnet18_int8_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 6.59375,
+    "latency_ms_mean": 6.7049,
+    "latency_ms_median": 6.70459,
+    "clips_per_s": 149.1515513998619,
+    "latency_ms_p95": 6.72461,
+    "latency_ms_p99": 6.74316
+  },
+  "baseline_resnet18_int8_b32": {
+    "batch": 32,
+    "latency_ms_min": 6.58398,
+    "latency_ms_mean": 6.70258,
+    "latency_ms_median": 6.70264,
+    "clips_per_s": 4774.238210615519,
+    "latency_ms_p95": 6.7207,
+    "latency_ms_p99": 6.72852,
+    "power_w_total": 27.482136690647483,
+    "power_w_above_idle": 19.564866515208887
+  },
+  "baseline_resnet18_int8_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 1.95898,
+    "latency_ms_mean": 1.98635,
+    "latency_ms_median": 1.98633,
+    "clips_per_s": 503.44101936737604,
+    "latency_ms_p95": 2.0,
+    "latency_ms_p99": 2.00391
+  },
+  "baseline_resnet18_int8_b8": {
+    "batch": 8,
+    "latency_ms_min": 1.95703,
+    "latency_ms_mean": 1.98541,
+    "latency_ms_median": 1.98584,
+    "clips_per_s": 4028.5219353019374,
+    "latency_ms_p95": 1.99536,
+    "latency_ms_p99": 1.99829,
+    "power_w_total": 23.80108664259928,
+    "power_w_above_idle": 15.883816467160685
+  },
+  "baseline_shufflenet_v2_x1_0_fp16_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 1.06641,
+    "latency_ms_mean": 1.0814,
+    "latency_ms_median": 1.08203,
+    "clips_per_s": 924.1887932866925,
+    "latency_ms_p95": 1.08594,
+    "latency_ms_p99": 1.08838
+  },
+  "baseline_shufflenet_v2_x1_0_fp16_b1": {
+    "batch": 1,
+    "latency_ms_min": 1.06909,
+    "latency_ms_mean": 1.08273,
+    "latency_ms_median": 1.08276,
+    "clips_per_s": 923.5657024640733,
+    "latency_ms_p95": 1.08691,
+    "latency_ms_p99": 1.08838,
+    "power_w_total": 15.229014440433213,
+    "power_w_above_idle": 7.3117442649946165
+  },
+  "baseline_shufflenet_v2_x1_0_fp16_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 54.4609,
+    "latency_ms_mean": 55.6472,
+    "latency_ms_median": 55.5273,
+    "clips_per_s": 18.009159458500594,
+    "latency_ms_p95": 56.4385,
+    "latency_ms_p99": 56.8145
+  },
+  "baseline_shufflenet_v2_x1_0_fp16_b128": {
+    "batch": 128,
+    "latency_ms_min": 54.0977,
+    "latency_ms_mean": 55.6092,
+    "latency_ms_median": 55.5249,
+    "clips_per_s": 2305.2720491167024,
+    "latency_ms_p95": 56.3242,
+    "latency_ms_p99": 56.6797,
+    "power_w_total": 25.573317857142857,
+    "power_w_above_idle": 17.656047681704262
+  },
+  "baseline_shufflenet_v2_x1_0_fp16_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 14.0938,
+    "latency_ms_mean": 14.4764,
+    "latency_ms_median": 14.4607,
+    "clips_per_s": 69.15294556971655,
+    "latency_ms_p95": 14.6562,
+    "latency_ms_p99": 14.752
+  },
+  "baseline_shufflenet_v2_x1_0_fp16_b32": {
+    "batch": 32,
+    "latency_ms_min": 14.1309,
+    "latency_ms_mean": 14.4684,
+    "latency_ms_median": 14.4707,
+    "clips_per_s": 2211.3650341725,
+    "latency_ms_p95": 14.4922,
+    "latency_ms_p99": 14.5098,
+    "power_w_total": 24.078758992805756,
+    "power_w_above_idle": 16.16148881736716
+  },
+  "baseline_shufflenet_v2_x1_0_fp16_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 3.83984,
+    "latency_ms_mean": 3.93827,
+    "latency_ms_median": 3.93555,
+    "clips_per_s": 254.0940910419128,
+    "latency_ms_p95": 3.97754,
+    "latency_ms_p99": 4.01758
+  },
+  "baseline_shufflenet_v2_x1_0_fp16_b8": {
+    "batch": 8,
+    "latency_ms_min": 3.86182,
+    "latency_ms_mean": 3.92353,
+    "latency_ms_median": 3.92407,
+    "clips_per_s": 2038.6996154502851,
+    "latency_ms_p95": 3.94043,
+    "latency_ms_p99": 3.94824,
+    "power_w_total": 21.22705776173285,
+    "power_w_above_idle": 13.309787586294256
+  },
+  "baseline_shufflenet_v2_x1_0_fp32_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 1.17578,
+    "latency_ms_mean": 1.19018,
+    "latency_ms_median": 1.18994,
+    "clips_per_s": 840.3785064793183,
+    "latency_ms_p95": 1.19531,
+    "latency_ms_p99": 1.19922
+  },
+  "baseline_shufflenet_v2_x1_0_fp32_b1": {
+    "batch": 1,
+    "latency_ms_min": 1.17578,
+    "latency_ms_mean": 1.18487,
+    "latency_ms_median": 1.18481,
+    "clips_per_s": 844.0171841898701,
+    "latency_ms_p95": 1.1897,
+    "latency_ms_p99": 1.19202,
+    "power_w_total": 16.031563176895308,
+    "power_w_above_idle": 8.114293001456712
+  },
+  "baseline_shufflenet_v2_x1_0_fp32_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 64.1797,
+    "latency_ms_mean": 65.2153,
+    "latency_ms_median": 65.1055,
+    "clips_per_s": 15.359685433642317,
+    "latency_ms_p95": 65.9551,
+    "latency_ms_p99": 66.3691
+  },
+  "baseline_shufflenet_v2_x1_0_fp32_b128": {
+    "batch": 128,
+    "latency_ms_min": 64.2031,
+    "latency_ms_mean": 65.1243,
+    "latency_ms_median": 65.0469,
+    "clips_per_s": 1967.81091796842,
+    "latency_ms_p95": 65.7773,
+    "latency_ms_p99": 66.2471,
+    "power_w_total": 26.997067615658363,
+    "power_w_above_idle": 19.079797440219767
+  },
+  "baseline_shufflenet_v2_x1_0_fp32_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 17.0156,
+    "latency_ms_mean": 17.0793,
+    "latency_ms_median": 17.0586,
+    "clips_per_s": 58.621457798412536,
+    "latency_ms_p95": 17.29,
+    "latency_ms_p99": 17.3848
+  },
+  "baseline_shufflenet_v2_x1_0_fp32_b32": {
+    "batch": 32,
+    "latency_ms_min": 16.8613,
+    "latency_ms_mean": 17.0676,
+    "latency_ms_median": 17.0586,
+    "clips_per_s": 1875.8866495492011,
+    "latency_ms_p95": 17.0996,
+    "latency_ms_p99": 17.3538,
+    "power_w_total": 25.50371223021583,
+    "power_w_above_idle": 17.586442054777233
+  },
+  "baseline_shufflenet_v2_x1_0_fp32_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 4.83203,
+    "latency_ms_mean": 4.89589,
+    "latency_ms_median": 4.89258,
+    "clips_per_s": 204.39113923533188,
+    "latency_ms_p95": 4.92383,
+    "latency_ms_p99": 4.96875
+  },
+  "baseline_shufflenet_v2_x1_0_fp32_b8": {
+    "batch": 8,
+    "latency_ms_min": 4.83398,
+    "latency_ms_mean": 4.89271,
+    "latency_ms_median": 4.89233,
+    "clips_per_s": 1635.2126696277642,
+    "latency_ms_p95": 4.90381,
+    "latency_ms_p99": 4.90918,
+    "power_w_total": 22.77620216606498,
+    "power_w_above_idle": 14.858931990626385
+  },
+  "baseline_shufflenet_v2_x1_0_int8_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 1.06641,
+    "latency_ms_mean": 1.07663,
+    "latency_ms_median": 1.07617,
+    "clips_per_s": 929.2212196957729,
+    "latency_ms_p95": 1.08203,
+    "latency_ms_p99": 1.08398
+  },
+  "baseline_shufflenet_v2_x1_0_int8_b1": {
+    "batch": 1,
+    "latency_ms_min": 1.05933,
+    "latency_ms_mean": 1.06995,
+    "latency_ms_median": 1.06982,
+    "clips_per_s": 934.7366846759268,
+    "latency_ms_p95": 1.07422,
+    "latency_ms_p99": 1.07642,
+    "power_w_total": 13.548324909747292,
+    "power_w_above_idle": 5.631054734308695
+  },
+  "baseline_shufflenet_v2_x1_0_int8_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 42.3516,
+    "latency_ms_mean": 43.2201,
+    "latency_ms_median": 43.1523,
+    "clips_per_s": 23.173735814776965,
+    "latency_ms_p95": 43.8105,
+    "latency_ms_p99": 44.0034
+  },
+  "baseline_shufflenet_v2_x1_0_int8_b128": {
+    "batch": 128,
+    "latency_ms_min": 41.8945,
+    "latency_ms_mean": 43.1228,
+    "latency_ms_median": 43.082,
+    "clips_per_s": 2971.0784086161275,
+    "latency_ms_p95": 43.5059,
+    "latency_ms_p99": 43.9023,
+    "power_w_total": 24.62285,
+    "power_w_above_idle": 16.705579824561404
+  },
+  "baseline_shufflenet_v2_x1_0_int8_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 11.2383,
+    "latency_ms_mean": 11.5471,
+    "latency_ms_median": 11.53,
+    "clips_per_s": 86.73026886383349,
+    "latency_ms_p95": 11.6758,
+    "latency_ms_p99": 11.7603
+  },
+  "baseline_shufflenet_v2_x1_0_int8_b32": {
+    "batch": 32,
+    "latency_ms_min": 11.2568,
+    "latency_ms_mean": 11.5345,
+    "latency_ms_median": 11.5342,
+    "clips_per_s": 2774.3579962199374,
+    "latency_ms_p95": 11.5527,
+    "latency_ms_p99": 11.5605,
+    "power_w_total": 23.21553597122302,
+    "power_w_above_idle": 15.298265795784424
+  },
+  "baseline_shufflenet_v2_x1_0_int8_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 3.36328,
+    "latency_ms_mean": 3.44751,
+    "latency_ms_median": 3.44629,
+    "clips_per_s": 290.16710723705785,
+    "latency_ms_p95": 3.4668,
+    "latency_ms_p99": 3.48633
+  },
+  "baseline_shufflenet_v2_x1_0_int8_b8": {
+    "batch": 8,
+    "latency_ms_min": 3.36621,
+    "latency_ms_mean": 3.43714,
+    "latency_ms_median": 3.43726,
+    "clips_per_s": 2327.4352245684063,
+    "latency_ms_p95": 3.45044,
+    "latency_ms_p99": 3.45581,
+    "power_w_total": 19.501527075812277,
+    "power_w_above_idle": 11.584256900373681
+  },
+  "teacher_convnext_base_fp16_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 8.50781,
+    "latency_ms_mean": 8.53028,
+    "latency_ms_median": 8.52734,
+    "clips_per_s": 117.26986375587228,
+    "latency_ms_p95": 8.5625,
+    "latency_ms_p99": 8.60352
+  },
+  "teacher_convnext_base_fp16_b1": {
+    "batch": 1,
+    "latency_ms_min": 8.52246,
+    "latency_ms_mean": 8.54655,
+    "latency_ms_median": 8.54639,
+    "clips_per_s": 117.00846790282212,
+    "latency_ms_p95": 8.55518,
+    "latency_ms_p99": 8.56152,
+    "power_w_total": 23.523827956989248,
+    "power_w_above_idle": 15.606557781550652
+  },
+  "teacher_convnext_base_fp16_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 748.037,
+    "latency_ms_mean": 756.721,
+    "latency_ms_median": 753.598,
+    "clips_per_s": 1.3269674282575061,
+    "latency_ms_p95": 784.2,
+    "latency_ms_p99": 788.114
+  },
+  "teacher_convnext_base_fp16_b128": {
+    "batch": 128,
+    "latency_ms_min": 738.482,
+    "latency_ms_mean": 750.469,
+    "latency_ms_median": 747.781,
+    "clips_per_s": 171.17311084395033,
+    "latency_ms_p95": 779.375,
+    "latency_ms_p99": 786.5,
+    "power_w_total": 30.133803333333333,
+    "power_w_above_idle": 22.216533157894737
+  },
+  "teacher_convnext_base_fp16_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 184.098,
+    "latency_ms_mean": 184.986,
+    "latency_ms_median": 184.484,
+    "clips_per_s": 5.420524273107695,
+    "latency_ms_p95": 189.187,
+    "latency_ms_p99": 191.79
+  },
+  "teacher_convnext_base_fp16_b32": {
+    "batch": 32,
+    "latency_ms_min": 184.156,
+    "latency_ms_mean": 184.869,
+    "latency_ms_median": 184.379,
+    "clips_per_s": 173.5555567608025,
+    "latency_ms_p95": 188.375,
+    "latency_ms_p99": 190.531,
+    "power_w_total": 29.949475352112678,
+    "power_w_above_idle": 22.032205176674083
+  },
+  "teacher_convnext_base_fp16_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 48.9883,
+    "latency_ms_mean": 49.1391,
+    "latency_ms_median": 49.1123,
+    "clips_per_s": 20.361498036133515,
+    "latency_ms_p95": 49.3867,
+    "latency_ms_p99": 49.5469
+  },
+  "teacher_convnext_base_fp16_b8": {
+    "batch": 8,
+    "latency_ms_min": 48.9297,
+    "latency_ms_mean": 49.0563,
+    "latency_ms_median": 49.0225,
+    "clips_per_s": 163.1903717680657,
+    "latency_ms_p95": 49.3379,
+    "latency_ms_p99": 49.4727,
+    "power_w_total": 29.273281138790036,
+    "power_w_above_idle": 21.35601096335144
+  },
+  "teacher_convnext_base_fp32_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 13.6543,
+    "latency_ms_mean": 13.7021,
+    "latency_ms_median": 13.6816,
+    "clips_per_s": 73.090866565314,
+    "latency_ms_p95": 13.8477,
+    "latency_ms_p99": 13.918
+  },
+  "teacher_convnext_base_fp32_b1": {
+    "batch": 1,
+    "latency_ms_min": 13.625,
+    "latency_ms_mean": 13.6604,
+    "latency_ms_median": 13.6602,
+    "clips_per_s": 73.20537034596857,
+    "latency_ms_p95": 13.6741,
+    "latency_ms_p99": 13.6846,
+    "power_w_total": 26.6649537366548,
+    "power_w_above_idle": 18.747683561216206
+  },
+  "teacher_convnext_base_fp32_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 1303.66,
+    "latency_ms_mean": 1315.77,
+    "latency_ms_median": 1309.76,
+    "clips_per_s": 0.763498656242365,
+    "latency_ms_p95": 1355.5,
+    "latency_ms_p99": 1364.69
+  },
+  "teacher_convnext_base_fp32_b128": {
+    "batch": 128,
+    "latency_ms_min": 1268.54,
+    "latency_ms_mean": 1307.92,
+    "latency_ms_median": 1306.0,
+    "clips_per_s": 98.00918836140889,
+    "latency_ms_p95": 1357.75,
+    "latency_ms_p99": 1363.25,
+    "power_w_total": 30.30943492063492,
+    "power_w_above_idle": 22.392164745196325
+  },
+  "teacher_convnext_base_fp32_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 318.782,
+    "latency_ms_mean": 323.598,
+    "latency_ms_median": 322.107,
+    "clips_per_s": 3.1045584231326853,
+    "latency_ms_p95": 335.705,
+    "latency_ms_p99": 339.518
+  },
+  "teacher_convnext_base_fp32_b32": {
+    "batch": 32,
+    "latency_ms_min": 316.812,
+    "latency_ms_mean": 320.687,
+    "latency_ms_median": 318.359,
+    "clips_per_s": 100.51545582188662,
+    "latency_ms_p95": 331.828,
+    "latency_ms_p99": 337.281,
+    "power_w_total": 30.747629757785468,
+    "power_w_above_idle": 22.830359582346873
+  },
+  "teacher_convnext_base_fp32_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 84.3906,
+    "latency_ms_mean": 84.6491,
+    "latency_ms_median": 84.5635,
+    "clips_per_s": 11.825432958664198,
+    "latency_ms_p95": 85.3428,
+    "latency_ms_p99": 85.9941
+  },
+  "teacher_convnext_base_fp32_b8": {
+    "batch": 8,
+    "latency_ms_min": 84.4521,
+    "latency_ms_mean": 84.6728,
+    "latency_ms_median": 84.5781,
+    "clips_per_s": 94.58713307581985,
+    "latency_ms_p95": 85.5,
+    "latency_ms_p99": 85.9141,
+    "power_w_total": 29.447282685512366,
+    "power_w_above_idle": 21.53001251007377
+  },
+  "teacher_convnext_base_int8_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 8.27539,
+    "latency_ms_mean": 8.30271,
+    "latency_ms_median": 8.29883,
+    "clips_per_s": 120.49891370229297,
+    "latency_ms_p95": 8.33594,
+    "latency_ms_p99": 8.37305
+  },
+  "teacher_convnext_base_int8_b1": {
+    "batch": 1,
+    "latency_ms_min": 8.26929,
+    "latency_ms_mean": 8.30047,
+    "latency_ms_median": 8.29199,
+    "clips_per_s": 120.598312347217,
+    "latency_ms_p95": 8.35352,
+    "latency_ms_p99": 8.36621,
+    "power_w_total": 24.187728571428572,
+    "power_w_above_idle": 16.270458395989976
+  },
+  "teacher_convnext_base_int8_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 731.68,
+    "latency_ms_mean": 736.57,
+    "latency_ms_median": 733.041,
+    "clips_per_s": 1.364180175460854,
+    "latency_ms_p95": 763.26,
+    "latency_ms_p99": 767.176
+  },
+  "teacher_convnext_base_int8_b128": {
+    "batch": 128,
+    "latency_ms_min": 726.811,
+    "latency_ms_mean": 734.594,
+    "latency_ms_median": 730.938,
+    "clips_per_s": 175.11745182217916,
+    "latency_ms_p95": 754.188,
+    "latency_ms_p99": 764.438,
+    "power_w_total": 29.74530769230769,
+    "power_w_above_idle": 21.828037516869095
+  },
+  "teacher_convnext_base_int8_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 182.242,
+    "latency_ms_mean": 184.083,
+    "latency_ms_median": 183.22,
+    "clips_per_s": 5.457919441109049,
+    "latency_ms_p95": 192.805,
+    "latency_ms_p99": 196.525
+  },
+  "teacher_convnext_base_int8_b32": {
+    "batch": 32,
+    "latency_ms_min": 182.438,
+    "latency_ms_mean": 183.96,
+    "latency_ms_median": 182.727,
+    "clips_per_s": 175.12463948951168,
+    "latency_ms_p95": 192.201,
+    "latency_ms_p99": 196.215,
+    "power_w_total": 29.898091228070175,
+    "power_w_above_idle": 21.98082105263158
+  },
+  "teacher_convnext_base_int8_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 47.5938,
+    "latency_ms_mean": 47.6982,
+    "latency_ms_median": 47.6748,
+    "clips_per_s": 20.97544195256194,
+    "latency_ms_p95": 47.9082,
+    "latency_ms_p99": 48.0693
+  },
+  "teacher_convnext_base_int8_b8": {
+    "batch": 8,
+    "latency_ms_min": 47.6367,
+    "latency_ms_mean": 47.781,
+    "latency_ms_median": 47.752,
+    "clips_per_s": 167.53224995811692,
+    "latency_ms_p95": 48.0098,
+    "latency_ms_p99": 48.1562,
+    "power_w_total": 29.12788256227758,
+    "power_w_above_idle": 21.210612386838985
+  },
+  "teacher_resnest50d_fp16_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 4.58594,
+    "latency_ms_mean": 4.61133,
+    "latency_ms_median": 4.61133,
+    "clips_per_s": 216.8571756955152,
+    "latency_ms_p95": 4.625,
+    "latency_ms_p99": 4.63672
+  },
+  "teacher_resnest50d_fp16_b1": {
+    "batch": 1,
+    "latency_ms_min": 4.60547,
+    "latency_ms_mean": 4.61935,
+    "latency_ms_median": 4.61914,
+    "clips_per_s": 216.49051555051375,
+    "latency_ms_p95": 4.62695,
+    "latency_ms_p99": 4.63086,
+    "power_w_total": 18.7706654676259,
+    "power_w_above_idle": 10.853395292187304
+  },
+  "teacher_resnest50d_fp16_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 401.875,
+    "latency_ms_mean": 403.359,
+    "latency_ms_median": 403.069,
+    "clips_per_s": 2.4809647975904867,
+    "latency_ms_p95": 405.067,
+    "latency_ms_p99": 405.438
+  },
+  "teacher_resnest50d_fp16_b128": {
+    "batch": 128,
+    "latency_ms_min": 402.219,
+    "latency_ms_mean": 403.384,
+    "latency_ms_median": 403.203,
+    "clips_per_s": 317.4579554219587,
+    "latency_ms_p95": 404.719,
+    "latency_ms_p99": 405.094,
+    "power_w_total": 23.36673287671233,
+    "power_w_above_idle": 15.449462701273735
+  },
+  "teacher_resnest50d_fp16_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 100.234,
+    "latency_ms_mean": 100.735,
+    "latency_ms_median": 100.65,
+    "clips_per_s": 9.935419771485344,
+    "latency_ms_p95": 101.282,
+    "latency_ms_p99": 101.474
+  },
+  "teacher_resnest50d_fp16_b32": {
+    "batch": 32,
+    "latency_ms_min": 100.227,
+    "latency_ms_mean": 100.699,
+    "latency_ms_median": 100.641,
+    "clips_per_s": 317.96186444888264,
+    "latency_ms_p95": 101.234,
+    "latency_ms_p99": 101.428,
+    "power_w_total": 23.094519572953736,
+    "power_w_above_idle": 15.17724939751514
+  },
+  "teacher_resnest50d_fp16_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 26.9922,
+    "latency_ms_mean": 27.1247,
+    "latency_ms_median": 27.1123,
+    "clips_per_s": 36.88362846383376,
+    "latency_ms_p95": 27.25,
+    "latency_ms_p99": 27.3633
+  },
+  "teacher_resnest50d_fp16_b8": {
+    "batch": 8,
+    "latency_ms_min": 27.084,
+    "latency_ms_mean": 27.1325,
+    "latency_ms_median": 27.1172,
+    "clips_per_s": 295.0157095865355,
+    "latency_ms_p95": 27.2559,
+    "latency_ms_p99": 27.4102,
+    "power_w_total": 21.986010791366905,
+    "power_w_above_idle": 14.06874061592831
+  },
+  "teacher_resnest50d_fp32_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 6.73438,
+    "latency_ms_mean": 6.76102,
+    "latency_ms_median": 6.75977,
+    "clips_per_s": 147.93402734116694,
+    "latency_ms_p95": 6.78125,
+    "latency_ms_p99": 6.8125
+  },
+  "teacher_resnest50d_fp32_b1": {
+    "batch": 1,
+    "latency_ms_min": 6.75,
+    "latency_ms_mean": 6.77985,
+    "latency_ms_median": 6.77344,
+    "clips_per_s": 147.63547030755421,
+    "latency_ms_p95": 6.8208,
+    "latency_ms_p99": 6.83594,
+    "power_w_total": 21.35324820143885,
+    "power_w_above_idle": 13.435978026000253
+  },
+  "teacher_resnest50d_fp32_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 580.66,
+    "latency_ms_mean": 581.892,
+    "latency_ms_median": 581.769,
+    "clips_per_s": 1.7188953003683591,
+    "latency_ms_p95": 583.441,
+    "latency_ms_p99": 583.855
+  },
+  "teacher_resnest50d_fp32_b128": {
+    "batch": 128,
+    "latency_ms_min": 581.719,
+    "latency_ms_mean": 582.792,
+    "latency_ms_median": 582.594,
+    "clips_per_s": 219.70703440131547,
+    "latency_ms_p95": 584.562,
+    "latency_ms_p99": 585.137,
+    "power_w_total": 25.267594594594595,
+    "power_w_above_idle": 17.350324419156
+  },
+  "teacher_resnest50d_fp32_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 141.531,
+    "latency_ms_mean": 141.822,
+    "latency_ms_median": 141.734,
+    "clips_per_s": 7.055470105973161,
+    "latency_ms_p95": 142.729,
+    "latency_ms_p99": 143.164
+  },
+  "teacher_resnest50d_fp32_b32": {
+    "batch": 32,
+    "latency_ms_min": 141.375,
+    "latency_ms_mean": 141.735,
+    "latency_ms_median": 141.623,
+    "clips_per_s": 225.95199932214402,
+    "latency_ms_p95": 142.707,
+    "latency_ms_p99": 143.055,
+    "power_w_total": 25.53296453900709,
+    "power_w_above_idle": 17.615694363568494
+  },
+  "teacher_resnest50d_fp32_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 38.0977,
+    "latency_ms_mean": 38.1869,
+    "latency_ms_median": 38.1621,
+    "clips_per_s": 26.204008689249278,
+    "latency_ms_p95": 38.4043,
+    "latency_ms_p99": 38.5859
+  },
+  "teacher_resnest50d_fp32_b8": {
+    "batch": 8,
+    "latency_ms_min": 38.0586,
+    "latency_ms_mean": 38.1767,
+    "latency_ms_median": 38.1597,
+    "clips_per_s": 209.64525402453373,
+    "latency_ms_p95": 38.3467,
+    "latency_ms_p99": 38.5273,
+    "power_w_total": 24.561021505376345,
+    "power_w_above_idle": 16.64375132993775
+  },
+  "teacher_resnest50d_int8_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 3.89844,
+    "latency_ms_mean": 3.91381,
+    "latency_ms_median": 3.91406,
+    "clips_per_s": 255.4891851427929,
+    "latency_ms_p95": 3.92188,
+    "latency_ms_p99": 3.92773
+  },
+  "teacher_resnest50d_int8_b1": {
+    "batch": 1,
+    "latency_ms_min": 3.89014,
+    "latency_ms_mean": 3.90156,
+    "latency_ms_median": 3.90137,
+    "clips_per_s": 256.32021571909354,
+    "latency_ms_p95": 3.9082,
+    "latency_ms_p99": 3.91235,
+    "power_w_total": 16.887719424460432,
+    "power_w_above_idle": 8.970449249021836
+  },
+  "teacher_resnest50d_int8_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 323.844,
+    "latency_ms_mean": 324.733,
+    "latency_ms_median": 324.655,
+    "clips_per_s": 3.0801928200705366,
+    "latency_ms_p95": 325.277,
+    "latency_ms_p99": 325.555
+  },
+  "teacher_resnest50d_int8_b128": {
+    "batch": 128,
+    "latency_ms_min": 323.719,
+    "latency_ms_mean": 324.646,
+    "latency_ms_median": 324.562,
+    "clips_per_s": 394.37765357620424,
+    "latency_ms_p95": 325.172,
+    "latency_ms_p99": 325.344,
+    "power_w_total": 21.638631944444445,
+    "power_w_above_idle": 13.72136176900585
+  },
+  "teacher_resnest50d_int8_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 82.1758,
+    "latency_ms_mean": 82.3601,
+    "latency_ms_median": 82.3418,
+    "clips_per_s": 12.14450012023055,
+    "latency_ms_p95": 82.582,
+    "latency_ms_p99": 82.6504
+  },
+  "teacher_resnest50d_int8_b32": {
+    "batch": 32,
+    "latency_ms_min": 82.1953,
+    "latency_ms_mean": 82.3695,
+    "latency_ms_median": 82.3516,
+    "clips_per_s": 388.5777568377542,
+    "latency_ms_p95": 82.582,
+    "latency_ms_p99": 82.6855,
+    "power_w_total": 21.40892857142857,
+    "power_w_above_idle": 13.491658395989976
+  },
+  "teacher_resnest50d_int8_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 22.1641,
+    "latency_ms_mean": 22.217,
+    "latency_ms_median": 22.2109,
+    "clips_per_s": 45.022939187516045,
+    "latency_ms_p95": 22.2812,
+    "latency_ms_p99": 22.3164
+  },
+  "teacher_resnest50d_int8_b8": {
+    "batch": 8,
+    "latency_ms_min": 22.1543,
+    "latency_ms_mean": 22.2153,
+    "latency_ms_median": 22.2051,
+    "clips_per_s": 360.2775938860892,
+    "latency_ms_p95": 22.293,
+    "latency_ms_p99": 22.3809,
+    "power_w_total": 20.46090287769784,
+    "power_w_above_idle": 12.543632702259245
+  },
+  "teacher_swin_tiny_patch4_window7_224_fp16_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 2.86328,
+    "latency_ms_mean": 2.88912,
+    "latency_ms_median": 2.88867,
+    "clips_per_s": 346.1800759519087,
+    "latency_ms_p95": 2.9043,
+    "latency_ms_p99": 2.91309
+  },
+  "teacher_swin_tiny_patch4_window7_224_fp16_b1": {
+    "batch": 1,
+    "latency_ms_min": 2.8772,
+    "latency_ms_mean": 2.89494,
+    "latency_ms_median": 2.89441,
+    "clips_per_s": 345.49355481773483,
+    "latency_ms_p95": 2.90698,
+    "latency_ms_p99": 2.9126,
+    "power_w_total": 22.296010752688172,
+    "power_w_above_idle": 14.378740577249577
+  },
+  "teacher_swin_tiny_patch4_window7_224_fp16_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 228.496,
+    "latency_ms_mean": 230.764,
+    "latency_ms_median": 229.743,
+    "clips_per_s": 4.352689744627693,
+    "latency_ms_p95": 238.293,
+    "latency_ms_p99": 240.249
+  },
+  "teacher_swin_tiny_patch4_window7_224_fp16_b128": {
+    "batch": 128,
+    "latency_ms_min": 226.6,
+    "latency_ms_mean": 230.107,
+    "latency_ms_median": 229.297,
+    "clips_per_s": 558.227975071632,
+    "latency_ms_p95": 236.346,
+    "latency_ms_p99": 239.938,
+    "power_w_total": 29.823454545454545,
+    "power_w_above_idle": 21.90618437001595
+  },
+  "teacher_swin_tiny_patch4_window7_224_fp16_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 53.7031,
+    "latency_ms_mean": 54.1001,
+    "latency_ms_median": 54.0176,
+    "clips_per_s": 18.51248481976245,
+    "latency_ms_p95": 54.7324,
+    "latency_ms_p99": 55.875
+  },
+  "teacher_swin_tiny_patch4_window7_224_fp16_b32": {
+    "batch": 32,
+    "latency_ms_min": 53.6445,
+    "latency_ms_mean": 54.1283,
+    "latency_ms_median": 54.0312,
+    "clips_per_s": 592.2504034705873,
+    "latency_ms_p95": 54.8242,
+    "latency_ms_p99": 55.8594,
+    "power_w_total": 30.11358362989324,
+    "power_w_above_idle": 22.196313454454643
+  },
+  "teacher_swin_tiny_patch4_window7_224_fp16_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 14.5898,
+    "latency_ms_mean": 14.7107,
+    "latency_ms_median": 14.6934,
+    "clips_per_s": 68.05776743299712,
+    "latency_ms_p95": 14.8535,
+    "latency_ms_p99": 14.9707
+  },
+  "teacher_swin_tiny_patch4_window7_224_fp16_b8": {
+    "batch": 8,
+    "latency_ms_min": 14.6084,
+    "latency_ms_mean": 14.6983,
+    "latency_ms_median": 14.6982,
+    "clips_per_s": 544.2843341361528,
+    "latency_ms_p95": 14.7168,
+    "latency_ms_p99": 14.7249,
+    "power_w_total": 28.502136690647482,
+    "power_w_above_idle": 20.584866515208887
+  },
+  "teacher_swin_tiny_patch4_window7_224_fp32_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 5.80078,
+    "latency_ms_mean": 5.82759,
+    "latency_ms_median": 5.82324,
+    "clips_per_s": 171.72570596437723,
+    "latency_ms_p95": 5.85938,
+    "latency_ms_p99": 5.9082
+  },
+  "teacher_swin_tiny_patch4_window7_224_fp32_b1": {
+    "batch": 1,
+    "latency_ms_min": 5.80615,
+    "latency_ms_mean": 5.82974,
+    "latency_ms_median": 5.82178,
+    "clips_per_s": 171.7687717502207,
+    "latency_ms_p95": 5.88623,
+    "latency_ms_p99": 5.93311,
+    "power_w_total": 24.62255035971223,
+    "power_w_above_idle": 16.705280184273633
+  },
+  "teacher_swin_tiny_patch4_window7_224_fp32_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 529.805,
+    "latency_ms_mean": 533.741,
+    "latency_ms_median": 530.596,
+    "clips_per_s": 1.884673084606744,
+    "latency_ms_p95": 547.86,
+    "latency_ms_p99": 549.412
+  },
+  "teacher_swin_tiny_patch4_window7_224_fp32_b128": {
+    "batch": 128,
+    "latency_ms_min": 528.117,
+    "latency_ms_mean": 531.364,
+    "latency_ms_median": 529.75,
+    "clips_per_s": 241.62340726757904,
+    "latency_ms_p95": 541.906,
+    "latency_ms_p99": 547.375,
+    "power_w_total": 30.828333333333333,
+    "power_w_above_idle": 22.911063157894738
+  },
+  "teacher_swin_tiny_patch4_window7_224_fp32_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 125.223,
+    "latency_ms_mean": 125.678,
+    "latency_ms_median": 125.459,
+    "clips_per_s": 7.970731474027371,
+    "latency_ms_p95": 127.496,
+    "latency_ms_p99": 128.441
+  },
+  "teacher_swin_tiny_patch4_window7_224_fp32_b32": {
+    "batch": 32,
+    "latency_ms_min": 125.32,
+    "latency_ms_mean": 125.709,
+    "latency_ms_median": 125.523,
+    "clips_per_s": 254.93335882666923,
+    "latency_ms_p95": 127.205,
+    "latency_ms_p99": 128.414,
+    "power_w_total": 30.458901060070673,
+    "power_w_above_idle": 22.541630884632077
+  },
+  "teacher_swin_tiny_patch4_window7_224_fp32_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 33.4141,
+    "latency_ms_mean": 33.514,
+    "latency_ms_median": 33.4763,
+    "clips_per_s": 29.87187950878681,
+    "latency_ms_p95": 33.8652,
+    "latency_ms_p99": 34.082
+  },
+  "teacher_swin_tiny_patch4_window7_224_fp32_b8": {
+    "batch": 8,
+    "latency_ms_min": 33.373,
+    "latency_ms_mean": 33.5178,
+    "latency_ms_median": 33.4619,
+    "clips_per_s": 239.0778766298387,
+    "latency_ms_p95": 33.9551,
+    "latency_ms_p99": 34.1641,
+    "power_w_total": 29.600212230215828,
+    "power_w_above_idle": 21.682942054777232
+  },
+  "teacher_swin_tiny_patch4_window7_224_int8_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 2.875,
+    "latency_ms_mean": 2.89518,
+    "latency_ms_median": 2.89453,
+    "clips_per_s": 345.4792315159974,
+    "latency_ms_p95": 2.9082,
+    "latency_ms_p99": 2.92188
+  },
+  "teacher_swin_tiny_patch4_window7_224_int8_b1": {
+    "batch": 1,
+    "latency_ms_min": 2.88232,
+    "latency_ms_mean": 2.89652,
+    "latency_ms_median": 2.896,
+    "clips_per_s": 345.30386740331494,
+    "latency_ms_p95": 2.90625,
+    "latency_ms_p99": 2.91113,
+    "power_w_total": 22.208928315412187,
+    "power_w_above_idle": 14.291658139973592
+  },
+  "teacher_swin_tiny_patch4_window7_224_int8_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 226.59,
+    "latency_ms_mean": 228.722,
+    "latency_ms_median": 227.975,
+    "clips_per_s": 4.386445882223928,
+    "latency_ms_p95": 235.049,
+    "latency_ms_p99": 236.896
+  },
+  "teacher_swin_tiny_patch4_window7_224_int8_b128": {
+    "batch": 128,
+    "latency_ms_min": 224.92,
+    "latency_ms_mean": 228.347,
+    "latency_ms_median": 227.586,
+    "clips_per_s": 562.4247537194731,
+    "latency_ms_p95": 234.691,
+    "latency_ms_p99": 237.836,
+    "power_w_total": 29.811202090592335,
+    "power_w_above_idle": 21.89393191515374
+  },
+  "teacher_swin_tiny_patch4_window7_224_int8_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 53.2734,
+    "latency_ms_mean": 53.8691,
+    "latency_ms_median": 53.709,
+    "clips_per_s": 18.618853451004487,
+    "latency_ms_p95": 54.9883,
+    "latency_ms_p99": 55.5664
+  },
+  "teacher_swin_tiny_patch4_window7_224_int8_b32": {
+    "batch": 32,
+    "latency_ms_min": 53.2969,
+    "latency_ms_mean": 53.7342,
+    "latency_ms_median": 53.6445,
+    "clips_per_s": 596.5196804891461,
+    "latency_ms_p95": 54.5039,
+    "latency_ms_p99": 55.0908,
+    "power_w_total": 30.207612099644127,
+    "power_w_above_idle": 22.29034192420553
+  },
+  "teacher_swin_tiny_patch4_window7_224_int8_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 14.5078,
+    "latency_ms_mean": 14.6638,
+    "latency_ms_median": 14.6494,
+    "clips_per_s": 68.26218138626838,
+    "latency_ms_p95": 14.791,
+    "latency_ms_p99": 14.9414
+  },
+  "teacher_swin_tiny_patch4_window7_224_int8_b8": {
+    "batch": 8,
+    "latency_ms_min": 14.5469,
+    "latency_ms_mean": 14.6831,
+    "latency_ms_median": 14.6572,
+    "clips_per_s": 545.8068389596922,
+    "latency_ms_p95": 14.8711,
+    "latency_ms_p99": 14.9424,
+    "power_w_total": 28.57660071942446,
+    "power_w_above_idle": 20.659330543985863
+  },
+  "tinyfeeder_fp16_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 0.761719,
+    "latency_ms_mean": 0.775633,
+    "latency_ms_median": 0.775391,
+    "clips_per_s": 1289.6719203601795,
+    "latency_ms_p95": 0.780273,
+    "latency_ms_p99": 0.782227
+  },
+  "tinyfeeder_fp16_b1": {
+    "batch": 1,
+    "latency_ms_min": 0.761719,
+    "latency_ms_mean": 0.775184,
+    "latency_ms_median": 0.775146,
+    "clips_per_s": 1290.079546304825,
+    "latency_ms_p95": 0.779785,
+    "latency_ms_p99": 0.781494,
+    "power_w_total": 13.015054151624549,
+    "power_w_above_idle": 5.097783976185952
+  },
+  "tinyfeeder_fp16_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 25.7188,
+    "latency_ms_mean": 26.7973,
+    "latency_ms_median": 26.7324,
+    "clips_per_s": 37.40778979814757,
+    "latency_ms_p95": 27.3403,
+    "latency_ms_p99": 27.6074
+  },
+  "tinyfeeder_fp16_b128": {
+    "batch": 128,
+    "latency_ms_min": 25.7949,
+    "latency_ms_mean": 26.8191,
+    "latency_ms_median": 26.7715,
+    "clips_per_s": 4781.203892198793,
+    "latency_ms_p95": 27.2705,
+    "latency_ms_p99": 27.666,
+    "power_w_total": 26.64924285714286,
+    "power_w_above_idle": 18.731972681704264
+  },
+  "tinyfeeder_fp16_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 6.85938,
+    "latency_ms_mean": 7.13912,
+    "latency_ms_median": 7.12158,
+    "clips_per_s": 140.41827796640632,
+    "latency_ms_p95": 7.26758,
+    "latency_ms_p99": 7.354
+  },
+  "tinyfeeder_fp16_b32": {
+    "batch": 32,
+    "latency_ms_min": 6.87744,
+    "latency_ms_mean": 7.14087,
+    "latency_ms_median": 7.14111,
+    "clips_per_s": 4481.096076100214,
+    "latency_ms_p95": 7.15332,
+    "latency_ms_p99": 7.15796,
+    "power_w_total": 24.69828417266187,
+    "power_w_above_idle": 16.781013997223276
+  },
+  "tinyfeeder_fp16_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 2.16016,
+    "latency_ms_mean": 2.21922,
+    "latency_ms_median": 2.2168,
+    "clips_per_s": 451.1006856730422,
+    "latency_ms_p95": 2.23828,
+    "latency_ms_p99": 2.26367
+  },
+  "tinyfeeder_fp16_b8": {
+    "batch": 8,
+    "latency_ms_min": 2.13696,
+    "latency_ms_mean": 2.20578,
+    "latency_ms_median": 2.20581,
+    "clips_per_s": 3626.7856252351744,
+    "latency_ms_p95": 2.21265,
+    "latency_ms_p99": 2.21631,
+    "power_w_total": 20.24974729241877,
+    "power_w_above_idle": 12.332477116980176
+  },
+  "tinyfeeder_fp32_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 0.921875,
+    "latency_ms_mean": 0.935882,
+    "latency_ms_median": 0.935547,
+    "clips_per_s": 1068.8933853670633,
+    "latency_ms_p95": 0.941406,
+    "latency_ms_p99": 0.943359
+  },
+  "tinyfeeder_fp32_b1": {
+    "batch": 1,
+    "latency_ms_min": 0.922119,
+    "latency_ms_mean": 0.933243,
+    "latency_ms_median": 0.933105,
+    "clips_per_s": 1071.6907529163384,
+    "latency_ms_p95": 0.938477,
+    "latency_ms_p99": 0.941406,
+    "power_w_total": 13.81541155234657,
+    "power_w_above_idle": 5.898141376907973
+  },
+  "tinyfeeder_fp32_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 43.4492,
+    "latency_ms_mean": 43.8218,
+    "latency_ms_median": 43.7461,
+    "clips_per_s": 22.859180589812578,
+    "latency_ms_p95": 44.5547,
+    "latency_ms_p99": 44.8828
+  },
+  "tinyfeeder_fp32_b128": {
+    "batch": 128,
+    "latency_ms_min": 43.4492,
+    "latency_ms_mean": 43.8511,
+    "latency_ms_median": 43.7383,
+    "clips_per_s": 2926.496914603448,
+    "latency_ms_p95": 44.5918,
+    "latency_ms_p99": 44.9414,
+    "power_w_total": 25.910231316725977,
+    "power_w_above_idle": 17.99296114128738
+  },
+  "tinyfeeder_fp32_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 11.5586,
+    "latency_ms_mean": 11.6447,
+    "latency_ms_median": 11.627,
+    "clips_per_s": 86.0067085232648,
+    "latency_ms_p95": 11.8066,
+    "latency_ms_p99": 11.9668
+  },
+  "tinyfeeder_fp32_b32": {
+    "batch": 32,
+    "latency_ms_min": 11.5264,
+    "latency_ms_mean": 11.6693,
+    "latency_ms_median": 11.6211,
+    "clips_per_s": 2753.6119644439855,
+    "latency_ms_p95": 11.9307,
+    "latency_ms_p99": 12.0479,
+    "power_w_total": 24.606996402877698,
+    "power_w_above_idle": 16.689726227439103
+  },
+  "tinyfeeder_fp32_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 3.26758,
+    "latency_ms_mean": 3.29035,
+    "latency_ms_median": 3.28613,
+    "clips_per_s": 304.3093243420072,
+    "latency_ms_p95": 3.32422,
+    "latency_ms_p99": 3.37109
+  },
+  "tinyfeeder_fp32_b8": {
+    "batch": 8,
+    "latency_ms_min": 3.27051,
+    "latency_ms_mean": 3.2939,
+    "latency_ms_median": 3.29395,
+    "clips_per_s": 2428.6950318007252,
+    "latency_ms_p95": 3.30273,
+    "latency_ms_p99": 3.30688,
+    "power_w_total": 21.63074729241877,
+    "power_w_above_idle": 13.713477116980176
+  },
+  "tinyfeeder_int8_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 0.769531,
+    "latency_ms_mean": 0.780019,
+    "latency_ms_median": 0.779297,
+    "clips_per_s": 1283.2078142223054,
+    "latency_ms_p95": 0.785156,
+    "latency_ms_p99": 0.787109
+  },
+  "tinyfeeder_int8_b1": {
+    "batch": 1,
+    "latency_ms_min": 0.77002,
+    "latency_ms_mean": 0.78128,
+    "latency_ms_median": 0.78125,
+    "clips_per_s": 1280.0,
+    "latency_ms_p95": 0.785645,
+    "latency_ms_p99": 0.787842,
+    "power_w_total": 12.36807942238267,
+    "power_w_above_idle": 4.4508092469440745
+  },
+  "tinyfeeder_int8_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 20.0859,
+    "latency_ms_mean": 21.5079,
+    "latency_ms_median": 21.4707,
+    "clips_per_s": 46.57510002002729,
+    "latency_ms_p95": 21.8496,
+    "latency_ms_p99": 22.2773
+  },
+  "tinyfeeder_int8_b128": {
+    "batch": 128,
+    "latency_ms_min": 20.0781,
+    "latency_ms_mean": 21.5305,
+    "latency_ms_median": 21.4639,
+    "clips_per_s": 5963.501507181826,
+    "latency_ms_p95": 22.0273,
+    "latency_ms_p99": 22.2852,
+    "power_w_total": 24.699734767025088,
+    "power_w_above_idle": 16.782464591586493
+  },
+  "tinyfeeder_int8_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 5.51953,
+    "latency_ms_mean": 5.86766,
+    "latency_ms_median": 5.86035,
+    "clips_per_s": 170.63827245812962,
+    "latency_ms_p95": 5.92969,
+    "latency_ms_p99": 6.0332
+  },
+  "tinyfeeder_int8_b32": {
+    "batch": 32,
+    "latency_ms_min": 5.61328,
+    "latency_ms_mean": 5.92002,
+    "latency_ms_median": 5.88892,
+    "clips_per_s": 5433.933556577437,
+    "latency_ms_p95": 6.05322,
+    "latency_ms_p99": 6.11328,
+    "power_w_total": 22.304327338129497,
+    "power_w_above_idle": 14.387057162690901
+  },
+  "tinyfeeder_int8_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 1.79688,
+    "latency_ms_mean": 1.94618,
+    "latency_ms_median": 1.94531,
+    "clips_per_s": 514.0568855349533,
+    "latency_ms_p95": 1.96484,
+    "latency_ms_p99": 1.98047
+  },
+  "tinyfeeder_int8_b8": {
+    "batch": 8,
+    "latency_ms_min": 1.86035,
+    "latency_ms_mean": 1.95168,
+    "latency_ms_median": 1.9491,
+    "clips_per_s": 4104.4584680108765,
+    "latency_ms_p95": 1.98071,
+    "latency_ms_p99": 1.9939,
+    "power_w_total": 17.784805054151626,
+    "power_w_above_idle": 9.86753487871303
+  },
+  "tinyfeeder_mixed_b1.power": {
+    "batch": 1,
+    "latency_ms_min": 0.757812,
+    "latency_ms_mean": 0.768488,
+    "latency_ms_median": 0.768555,
+    "clips_per_s": 1301.143054173091,
+    "latency_ms_p95": 0.773438,
+    "latency_ms_p99": 0.774414
+  },
+  "tinyfeeder_mixed_b1": {
+    "batch": 1,
+    "latency_ms_min": 0.761963,
+    "latency_ms_mean": 0.772236,
+    "latency_ms_median": 0.772217,
+    "clips_per_s": 1294.9727861468991,
+    "latency_ms_p95": 0.776611,
+    "latency_ms_p99": 0.77832,
+    "power_w_total": 12.315736462093863,
+    "power_w_above_idle": 4.398466286655267
+  },
+  "tinyfeeder_mixed_b128.power": {
+    "batch": 1,
+    "latency_ms_min": 23.6562,
+    "latency_ms_mean": 25.2813,
+    "latency_ms_median": 25.2188,
+    "clips_per_s": 39.65295731755674,
+    "latency_ms_p95": 25.7832,
+    "latency_ms_p99": 26.3037
+  },
+  "tinyfeeder_mixed_b128": {
+    "batch": 128,
+    "latency_ms_min": 23.6484,
+    "latency_ms_mean": 25.218,
+    "latency_ms_median": 25.2188,
+    "clips_per_s": 5075.578536647263,
+    "latency_ms_p95": 25.2793,
+    "latency_ms_p99": 25.3066,
+    "power_w_total": 25.17085304659498,
+    "power_w_above_idle": 17.253582871156386
+  },
+  "tinyfeeder_mixed_b32.power": {
+    "batch": 1,
+    "latency_ms_min": 6.39844,
+    "latency_ms_mean": 6.78719,
+    "latency_ms_median": 6.77832,
+    "clips_per_s": 147.5291812720556,
+    "latency_ms_p95": 6.85938,
+    "latency_ms_p99": 6.97266
+  },
+  "tinyfeeder_mixed_b32": {
+    "batch": 32,
+    "latency_ms_min": 6.34131,
+    "latency_ms_mean": 6.75647,
+    "latency_ms_median": 6.75684,
+    "clips_per_s": 4735.941653198833,
+    "latency_ms_p95": 6.77222,
+    "latency_ms_p99": 6.78369,
+    "power_w_total": 23.161334532374102,
+    "power_w_above_idle": 15.244064356935507
+  },
+  "tinyfeeder_mixed_b8.power": {
+    "batch": 1,
+    "latency_ms_min": 2.00977,
+    "latency_ms_mean": 2.16788,
+    "latency_ms_median": 2.16602,
+    "clips_per_s": 461.6762541435444,
+    "latency_ms_p95": 2.1875,
+    "latency_ms_p99": 2.21094
+  },
+  "tinyfeeder_mixed_b8": {
+    "batch": 8,
+    "latency_ms_min": 2.07349,
+    "latency_ms_mean": 2.16726,
+    "latency_ms_median": 2.16748,
+    "clips_per_s": 3690.9221769059004,
+    "latency_ms_p95": 2.17358,
+    "latency_ms_p99": 2.17603,
+    "power_w_total": 18.93679856115108,
+    "power_w_above_idle": 11.019528385712483
+  },
+  "_environment": "date: 2026-12-08T15:47:27+00:00\n# R36 (release), REVISION: 5.0, GCID: 43688277, BOARD: generic, EABI: aarch64, DATE: Fri Jan 16 03:50:45 UTC 2026\n# KERNEL_VARIANT: oot\nTARGET_USERSPACE_LIB_DIR=nvidia\nTARGET_USERSPACE_LIB_DIR_PATH=usr/lib/aarch64-linux-gnu/nvidia\nii  cuda-runtime-12-6                            12.6.11-1                                   arm64        CUDA Runtime 12.6 meta-package\nii  libcudnn9-cuda-12                            9.3.0.75-1                                  arm64        cuDNN runtime libraries for CUDA 12.6\nii  libcudnn9-dev-cuda-12                        9.3.0.75-1                                  arm64        cuDNN development headers and symlinks for CUDA 12.6\nii  libcudnn9-samples                            9.3.0.75-1                                  all          cuDNN samples\nii  nvidia-jetpack                               6.2.3+b81                                   arm64        NVIDIA Jetpack Meta Package\nii  nvidia-tensorrt                              6.2.3+b81                                   arm64        NVIDIA TensorRT Meta Package\nii  tensorrt                                     10.3.0.30-1+cuda12.5                        arm64        Meta package for TensorRT\n&&&& RUNNING TensorRT.trtexec [TensorRT v100300] # /usr/src/tensorrt/bin/trtexec --version\n=== Model Options ===\n  --onnx=<file>               ONNX model\nPalit Pandora Orin NX Super\u0000\n               total        used        free      shared  buff/cache   available\nMem:           15642        3358        7653         317        4630       11683\nSwap:           7821           0        7821\nnvpmodel:\nNV Power Mode: MAXN_SUPER\n0\njetson_clocks:\nSOC family:tegra234  Machine:Palit Pandora Orin NX Super\nOnline CPUs: 0-7\ncpu0:  Online=1 Governor=schedutil MinFreq=1984000 MaxFreq=1984000 CurrentFreq=1984000 IdleStates: WFI=0 c7=0 \ncpu1:  Online=1 Governor=schedutil MinFreq=1984000 MaxFreq=1984000 CurrentFreq=1984000 IdleStates: WFI=0 c7=0 \ncpu2:  Online=1 Governor=schedutil MinFreq=1984000 MaxFreq=1984000 CurrentFreq=1984000 IdleStates: WFI=0 c7=0 \ncpu3:  Online=1 Governor=schedutil MinFreq=1984000 MaxFreq=1984000 CurrentFreq=1984000 IdleStates: WFI=0 c7=0 \ncpu4:  Online=1 Governor=schedutil MinFreq=1984000 MaxFreq=1984000 CurrentFreq=1984000 IdleStates: WFI=0 c7=0 \ncpu5:  Online=1 Governor=schedutil MinFreq=1984000 MaxFreq=1984000 CurrentFreq=1984000 IdleStates: WFI=0 c7=0 \ncpu6:  Online=1 Governor=schedutil MinFreq=1984000 MaxFreq=1984000 CurrentFreq=1984000 IdleStates: WFI=0 c7=0 \ncpu7:  Online=1 Governor=schedutil MinFreq=1984000 MaxFreq=1984000 CurrentFreq=1984000 IdleStates: WFI=0 c7=0 \nGPU MinFreq=1173000000 MaxFreq=1173000000 CurrentFreq=1173000000\nActive GPU TPCs: 4\nEMC MinFreq=204000000 MaxFreq=3199000000 CurrentFreq=3199000000 FreqOverride=1\nDLA0_CORE:   Online=1 MinFreq=0 MaxFreq=1228800000 CurrentFreq=1228800000\nDLA0_FALCON: Online=1 MinFreq=0 MaxFreq=652800000 CurrentFreq=652800000\nDLA1_CORE:   Online=1 MinFreq=0 MaxFreq=1228800000 CurrentFreq=1228800000\nDLA1_FALCON: Online=1 MinFreq=0 MaxFreq=652800000 CurrentFreq=652800000\nPVA0_VPS0: Online=1 MinFreq=0 MaxFreq=1190400000 CurrentFreq=1190400000\nPVA0_AXI:  Online=1 MinFreq=0 MaxFreq=857600000 CurrentFreq=857600000\nFAN Dynamic Speed Control=nvfancontrol hwmon0_pwm1=255"
+}
