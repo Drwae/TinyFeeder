@@ -1,0 +1,53 @@
+{
+  "models": {
+    "tinyfeeder_stage1_fp32": {
+      "params": 428068,
+      "size_mb": 1.712272,
+      "flops": 145794080,
+      "host_cpu_latency_ms": 5.751851596869528
+    },
+    "tinyfeeder_stage2_qat": {
+      "params": 428068,
+      "size_mb": 0.464184,
+      "flops": 145794080,
+      "host_cpu_latency_ms": 8.17259110044688
+    },
+    "tinyfeeder_final": {
+      "params": 428068,
+      "size_mb": 0.464184,
+      "flops": 145794080,
+      "host_cpu_latency_ms": 5.720636574551463
+    },
+    "teacher_resnest50d": {
+      "params": 25831780,
+      "size_mb": 103.32712,
+      "flops": 10853849088,
+      "host_cpu_latency_ms": 138.55709810741246
+    },
+    "teacher_swin_tiny_patch4_window7_224": {
+      "params": 27911774,
+      "size_mb": 111.647096,
+      "flops": 199368704,
+      "host_cpu_latency_ms": 123.80811001639813
+    },
+    "teacher_convnext_base": {
+      "params": 87959908,
+      "size_mb": 351.839632,
+      "flops": 1395527680,
+      "host_cpu_latency_ms": 344.10278347786516
+    },
+    "baseline_mobilenet_v3_large": {
+      "params": 3365140,
+      "size_mb": 13.46056,
+      "flops": 543777152,
+      "host_cpu_latency_ms": 13.56492005288601
+    }
+  },
+  "params_breakdown": {
+    "visual": 290848,
+    "acoustic": 115776,
+    "fusion": 21444,
+    "total": 428068
+  },
+  "data": "/workspace/agritech-ml/jobs/85fb4316-376c-4c84-8fee-d4fc94e44634/TinyFeeder/data/avffia/avffia_full_224.npz"
+}
