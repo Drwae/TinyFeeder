@@ -1,17 +1,16 @@
 {
-  "title": "TinyFeeder: hardware-aware NAS, mixed-precision QAT and multi-teacher distillation for fish feeding-intensity recognition on edge devices (code)",
+  "title": "TinyFeeder: compact audio-visual fish feeding intensity recognition for edge devices under session-level cross-validation (code, predictions and weights)",
   "upload_type": "software",
   "license": "MIT",
-  "version": "1.0.0",
-  "description": "Reference implementation of the TinyFeeder pipeline (hardware-aware NAS with NSGA-II and a gradient-boosted latency predictor, mixed-precision INT8/FP16 quantization-aware training, multi-teacher knowledge distillation, gated audio-visual fusion, ONNX/TensorRT/TFLite deployment) accompanying the Scientific Reports article 'Tiny Feeder: Hardware-Aware Neural Architecture Search for Ultra-Lightweight Fish Feeding Intensity Recognition on Edge Devices'. Includes a synthetic AV-FFIA-like data generator and an end-to-end demonstration run on synthetic data; the farm recordings used in the article are available from the corresponding author on reasonable request.",
+  "version": "2.0.0",
+  "description": "Code, configurations, session-level splits, per-fold test predictions and trained weights accompanying the revised article 'Compact audio visual fish feeding intensity recognition for edge devices under session level cross validation' (Scientific Reports, under revision). All experiments use the public AV-FFIA dataset (Cui et al., 2024; Zenodo 10.5281/zenodo.11059975 and companion records). Release 2.0.0 contains: the five-fold session-level cross-validation on Part 1 of AV-FFIA (runs/cv: per-fold predictions of TinyFeeder variants, MobileNetV3-L and three teachers; final TinyFeeder weights per fold); the single-split runs used for the architecture search and the from-scratch/pretrained comparison (runs/avffia*); the replication on the complete AV-FFIA release, folds 0, 1 and 3 (runs/cv_full); raw trtexec and tegrastats logs of the Jetson Orin NX 16 GB benchmark (runs/jetson_orin_nx); and scripts/cv_stats.py, which recomputes the confidence intervals and paired tests reported in the article.",
   "keywords": [
     "fish feeding intensity",
-    "neural architecture search",
+    "audio-visual fusion",
     "edge AI",
     "quantization-aware training",
-    "knowledge distillation",
-    "precision aquaculture",
-    "multimodal fusion"
+    "session-level cross-validation",
+    "precision aquaculture"
   ],
   "creators": [
     {

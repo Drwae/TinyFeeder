@@ -1,0 +1,35 @@
+{
+  "split_unit": "group_id",
+  "train": {
+    "units": 26,
+    "samples": 4563,
+    "per_level": [
+      769,
+      1374,
+      1130,
+      1290
+    ]
+  },
+  "val": {
+    "units": 6,
+    "samples": 1061,
+    "per_level": [
+      176,
+      330,
+      275,
+      280
+    ]
+  },
+  "test": {
+    "units": 8,
+    "samples": 1480,
+    "per_level": [
+      236,
+      439,
+      370,
+      435
+    ]
+  },
+  "unit_overlap_train_test": 0,
+  "unit_overlap_val_test": 0
+}

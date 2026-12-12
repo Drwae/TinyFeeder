@@ -1,0 +1,81 @@
+seed: 2026
+out_dir: /workspace/TinyFeeder/runs/cv/fold2/no_kd
+data:
+  synthetic: false
+  path: data/avffia/avffia_224.npz
+  img_size: 224
+  n_mels: 128
+  split_fracs:
+  - 0.64
+  - 0.16
+  - 0.2
+train:
+  ema_decay: 0.995
+  select: last
+teachers:
+  backbones:
+  - resnest50d
+  - swin_tiny_patch4_window7_224
+  - convnext_base
+  use_timm: true
+  pretrained: true
+  epochs: 30
+  lr: 0.0001
+  batch_size: 32
+baselines:
+  backbones:
+  - mobilenet_v3_large
+  use_timm: false
+  pretrained: true
+  epochs: 30
+  lr: 0.0003
+  batch_size: 64
+nas:
+  latency_csv: data/jetson_latency.csv
+  profile_archs: 300
+  population: 16
+  generations: 12
+  proxy_epochs: 4
+  proxy_train_units: null
+  proxy_batch_size: 128
+  latency_budget_ms: 50.0
+  params_budget: 500000
+  patience: 10
+student:
+  visual_backbone: mobilenetv3_small_050
+stage1:
+  modality_dropout: 0.3
+  epochs: 30
+  lr: 0.0005
+  batch_size: 128
+  weight_decay: 0.01
+  kd: false
+  warmup: 0
+  ramp: 5
+  beta_max: 0.7
+  tau: 4.0
+  lambdas:
+  - 1.0
+  - 0.5
+  - 0.3
+stage2:
+  modality_dropout: 0.3
+  epochs: 30
+  lr: 0.0001
+  batch_size: 128
+  fp16_fraction: 0.15
+  sensitivity_val_units: null
+stage3:
+  modality_dropout: 0.3
+  epochs: 60
+  warmup: 10
+  lr: 0.0001
+  batch_size: 64
+  tau: 4.0
+  beta_max: 0.0
+  lambdas:
+  - 1.0
+  - 0.5
+  - 0.3
+export:
+  onnx: true

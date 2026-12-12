@@ -1,0 +1,15 @@
+{
+  "onnx": "runs/avffia/tinyfeeder.onnx",
+  "onnx_mb": 0.790163,
+  "note": "FP32 graph; INT8/FP16 precision is applied when the TensorRT engine is built on the device",
+  "max_abs_diff_vs_torch": 7.62939453125e-06,
+  "comparison_onnx": [
+    "runs/avffia/onnx/baseline_efficientnet_b0.onnx",
+    "runs/avffia/onnx/baseline_mobilenet_v3_large.onnx",
+    "runs/avffia/onnx/baseline_resnet18.onnx",
+    "runs/avffia/onnx/baseline_shufflenet_v2_x1_0.onnx",
+    "runs/avffia/onnx/teacher_convnext_base.onnx",
+    "runs/avffia/onnx/teacher_resnest50d.onnx",
+    "runs/avffia/onnx/teacher_swin_tiny_patch4_window7_224.onnx"
+  ]
+}

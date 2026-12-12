@@ -1,0 +1,71 @@
+{
+  "models": {
+    "tinyfeeder_stage1_fp32": {
+      "params": 195140,
+      "size_mb": 0.78056,
+      "flops": 364833280,
+      "host_cpu_latency_ms": 11.124556476715952
+    },
+    "tinyfeeder_stage2_qat": {
+      "params": 195140,
+      "size_mb": 0.208352,
+      "flops": 364833280,
+      "host_cpu_latency_ms": 9.586886037141085
+    },
+    "tinyfeeder_final": {
+      "params": 195140,
+      "size_mb": 0.208352,
+      "flops": 364833280,
+      "host_cpu_latency_ms": 9.7081059939228
+    },
+    "teacher_resnest50d": {
+      "params": 25831780,
+      "size_mb": 103.32712,
+      "flops": 10853849088,
+      "host_cpu_latency_ms": 139.69050149898976
+    },
+    "teacher_swin_tiny_patch4_window7_224": {
+      "params": 27911774,
+      "size_mb": 111.647096,
+      "flops": 199368704,
+      "host_cpu_latency_ms": 124.33620350202546
+    },
+    "teacher_convnext_base": {
+      "params": 87959908,
+      "size_mb": 351.839632,
+      "flops": 1395527680,
+      "host_cpu_latency_ms": 356.0900540323928
+    },
+    "baseline_mobilenet_v3_large": {
+      "params": 3365140,
+      "size_mb": 13.46056,
+      "flops": 543777152,
+      "host_cpu_latency_ms": 14.408618968445808
+    },
+    "baseline_efficientnet_b0": {
+      "params": 4402016,
+      "size_mb": 17.608064,
+      "flops": 884687296,
+      "host_cpu_latency_ms": 30.58222954859957
+    },
+    "baseline_shufflenet_v2_x1_0": {
+      "params": 1647048,
+      "size_mb": 6.588192,
+      "flops": 403383728,
+      "host_cpu_latency_ms": 13.401509961113334
+    },
+    "baseline_resnet18": {
+      "params": 11567908,
+      "size_mb": 46.271632,
+      "flops": 3742734336,
+      "host_cpu_latency_ms": 52.72346147103235
+    }
+  },
+  "params_breakdown": {
+    "visual": 57920,
+    "acoustic": 115776,
+    "fusion": 21444,
+    "total": 195140
+  },
+  "data": "data/avffia/avffia_224.npz"
+}

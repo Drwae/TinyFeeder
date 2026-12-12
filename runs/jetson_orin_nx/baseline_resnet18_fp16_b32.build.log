@@ -1,0 +1,191 @@
+&&&& RUNNING TensorRT.trtexec [TensorRT v100300] # /usr/src/tensorrt/bin/trtexec --onnx=jetson_pack/onnx/baseline_resnet18.onnx --saveEngine=jetson_results/baseline_resnet18_fp16_b32.engine --minShapes=frame:32x3x224x224,mel:32x1x128x128 --optShapes=frame:32x3x224x224,mel:32x1x128x128 --maxShapes=frame:32x3x224x224,mel:32x1x128x128 --fp16
+[12/08/2026-20:16:51] [I] === Model Options ===
+[12/08/2026-20:16:51] [I] Format: ONNX
+[12/08/2026-20:16:51] [I] Model: jetson_pack/onnx/baseline_resnet18.onnx
+[12/08/2026-20:16:51] [I] Output:
+[12/08/2026-20:16:51] [I] === Build Options ===
+[12/08/2026-20:16:51] [I] Memory Pools: workspace: default, dlaSRAM: default, dlaLocalDRAM: default, dlaGlobalDRAM: default, tacticSharedMem: default
+[12/08/2026-20:16:51] [I] avgTiming: 8
+[12/08/2026-20:16:51] [I] Precision: FP32+FP16
+[12/08/2026-20:16:51] [I] LayerPrecisions: 
+[12/08/2026-20:16:51] [I] Layer Device Types: 
+[12/08/2026-20:16:51] [I] Calibration: 
+[12/08/2026-20:16:51] [I] Refit: Disabled
+[12/08/2026-20:16:51] [I] Strip weights: Disabled
+[12/08/2026-20:16:51] [I] Version Compatible: Disabled
+[12/08/2026-20:16:51] [I] ONNX Plugin InstanceNorm: Disabled
+[12/08/2026-20:16:51] [I] TensorRT runtime: full
+[12/08/2026-20:16:51] [I] Lean DLL Path: 
+[12/08/2026-20:16:51] [I] Tempfile Controls: { in_memory: allow, temporary: allow }
+[12/08/2026-20:16:51] [I] Exclude Lean Runtime: Disabled
+[12/08/2026-20:16:51] [I] Sparsity: Disabled
+[12/08/2026-20:16:51] [I] Safe mode: Disabled
+[12/08/2026-20:16:51] [I] Build DLA standalone loadable: Disabled
+[12/08/2026-20:16:51] [I] Allow GPU fallback for DLA: Disabled
+[12/08/2026-20:16:51] [I] DirectIO mode: Disabled
+[12/08/2026-20:16:51] [I] Restricted mode: Disabled
+[12/08/2026-20:16:51] [I] Skip inference: Disabled
+[12/08/2026-20:16:51] [I] Save engine: jetson_results/baseline_resnet18_fp16_b32.engine
+[12/08/2026-20:16:51] [I] Load engine: 
+[12/08/2026-20:16:51] [I] Profiling verbosity: 0
+[12/08/2026-20:16:51] [I] Tactic sources: Using default tactic sources
+[12/08/2026-20:16:51] [I] timingCacheMode: local
+[12/08/2026-20:16:51] [I] timingCacheFile: 
+[12/08/2026-20:16:51] [I] Enable Compilation Cache: Enabled
+[12/08/2026-20:16:51] [I] errorOnTimingCacheMiss: Disabled
+[12/08/2026-20:16:51] [I] Preview Features: Use default preview flags.
+[12/08/2026-20:16:51] [I] MaxAuxStreams: -1
+[12/08/2026-20:16:51] [I] BuilderOptimizationLevel: -1
+[12/08/2026-20:16:51] [I] Calibration Profile Index: 0
+[12/08/2026-20:16:51] [I] Weight Streaming: Disabled
+[12/08/2026-20:16:51] [I] Runtime Platform: Same As Build
+[12/08/2026-20:16:51] [I] Debug Tensors: 
+[12/08/2026-20:16:51] [I] Input(s)s format: fp32:CHW
+[12/08/2026-20:16:51] [I] Output(s)s format: fp32:CHW
+[12/08/2026-20:16:51] [I] Input build shape (profile 0): frame=32x3x224x224+32x3x224x224+32x3x224x224
+[12/08/2026-20:16:51] [I] Input build shape (profile 0): mel=32x1x128x128+32x1x128x128+32x1x128x128
+[12/08/2026-20:16:51] [I] Input calibration shapes: model
+[12/08/2026-20:16:51] [I] === System Options ===
+[12/08/2026-20:16:51] [I] Device: 0
+[12/08/2026-20:16:51] [I] DLACore: 
+[12/08/2026-20:16:51] [I] Plugins:
+[12/08/2026-20:16:51] [I] setPluginsToSerialize:
+[12/08/2026-20:16:51] [I] dynamicPlugins:
+[12/08/2026-20:16:51] [I] ignoreParsedPluginLibs: 0
+[12/08/2026-20:16:51] [I] 
+[12/08/2026-20:16:51] [I] === Inference Options ===
+[12/08/2026-20:16:51] [I] Batch: Explicit
+[12/08/2026-20:16:51] [I] Input inference shape : mel=32x1x128x128
+[12/08/2026-20:16:51] [I] Input inference shape : frame=32x3x224x224
+[12/08/2026-20:16:51] [I] Iterations: 10
+[12/08/2026-20:16:51] [I] Duration: 3s (+ 200ms warm up)
+[12/08/2026-20:16:51] [I] Sleep time: 0ms
+[12/08/2026-20:16:51] [I] Idle time: 0ms
+[12/08/2026-20:16:51] [I] Inference Streams: 1
+[12/08/2026-20:16:51] [I] ExposeDMA: Disabled
+[12/08/2026-20:16:51] [I] Data transfers: Enabled
+[12/08/2026-20:16:51] [I] Spin-wait: Disabled
+[12/08/2026-20:16:51] [I] Multithreading: Disabled
+[12/08/2026-20:16:51] [I] CUDA Graph: Disabled
+[12/08/2026-20:16:51] [I] Separate profiling: Disabled
+[12/08/2026-20:16:51] [I] Time Deserialize: Disabled
+[12/08/2026-20:16:51] [I] Time Refit: Disabled
+[12/08/2026-20:16:51] [I] NVTX verbosity: 0
+[12/08/2026-20:16:51] [I] Persistent Cache Ratio: 0
+[12/08/2026-20:16:51] [I] Optimization Profile Index: 0
+[12/08/2026-20:16:51] [I] Weight Streaming Budget: 100.000000%
+[12/08/2026-20:16:51] [I] Inputs:
+[12/08/2026-20:16:51] [I] Debug Tensor Save Destinations:
+[12/08/2026-20:16:51] [I] === Reporting Options ===
+[12/08/2026-20:16:51] [I] Verbose: Disabled
+[12/08/2026-20:16:51] [I] Averages: 10 inferences
+[12/08/2026-20:16:51] [I] Percentiles: 90,95,99
+[12/08/2026-20:16:51] [I] Dump refittable layers:Disabled
+[12/08/2026-20:16:51] [I] Dump output: Disabled
+[12/08/2026-20:16:51] [I] Profile: Disabled
+[12/08/2026-20:16:51] [I] Export timing to JSON file: 
+[12/08/2026-20:16:51] [I] Export output to JSON file: 
+[12/08/2026-20:16:51] [I] Export profile to JSON file: 
+[12/08/2026-20:16:51] [I] 
+[12/08/2026-20:16:51] [I] === Device Information ===
+[12/08/2026-20:16:51] [I] Available Devices: 
+[12/08/2026-20:16:51] [I]   Device 0: "Orin" UUID: GPU-9681d60e-09f7-513e-9562-043b855f137a
+[12/08/2026-20:16:51] [I] Selected Device: Orin
+[12/08/2026-20:16:51] [I] Selected Device ID: 0
+[12/08/2026-20:16:51] [I] Selected Device UUID: GPU-9681d60e-09f7-513e-9562-043b855f137a
+[12/08/2026-20:16:51] [I] Compute Capability: 8.7
+[12/08/2026-20:16:51] [I] SMs: 8
+[12/08/2026-20:16:51] [I] Device Global Memory: 15642 MiB
+[12/08/2026-20:16:51] [I] Shared Memory per SM: 164 KiB
+[12/08/2026-20:16:51] [I] Memory Bus Width: 256 bits (ECC disabled)
+[12/08/2026-20:16:51] [I] Application Compute Clock Rate: 1.173 GHz
+[12/08/2026-20:16:51] [I] Application Memory Clock Rate: 1.173 GHz
+[12/08/2026-20:16:51] [I] 
+[12/08/2026-20:16:51] [I] Note: The application clock rates do not reflect the actual clock rates that the GPU is currently running at.
+[12/08/2026-20:16:51] [I] 
+[12/08/2026-20:16:51] [I] TensorRT version: 10.3.0
+[12/08/2026-20:16:51] [I] Loading standard plugins
+[12/08/2026-20:16:51] [I] [TRT] [MemUsageChange] Init CUDA: CPU +2, GPU +0, now: CPU 31, GPU 4478 (MiB)
+[12/08/2026-20:16:53] [I] [TRT] [MemUsageChange] Init builder kernel library: CPU +928, GPU +1095, now: CPU 1002, GPU 5617 (MiB)
+[12/08/2026-20:16:53] [I] Start parsing network model.
+[12/08/2026-20:16:53] [I] [TRT] ----------------------------------------------------------------
+[12/08/2026-20:16:53] [I] [TRT] Input filename:   jetson_pack/onnx/baseline_resnet18.onnx
+[12/08/2026-20:16:53] [I] [TRT] ONNX IR version:  0.0.8
+[12/08/2026-20:16:53] [I] [TRT] Opset version:    17
+[12/08/2026-20:16:53] [I] [TRT] Producer name:    pytorch
+[12/08/2026-20:16:53] [I] [TRT] Producer version: 2.4.1
+[12/08/2026-20:16:53] [I] [TRT] Domain:           
+[12/08/2026-20:16:53] [I] [TRT] Model version:    0
+[12/08/2026-20:16:53] [I] [TRT] Doc string:       
+[12/08/2026-20:16:53] [I] [TRT] ----------------------------------------------------------------
+[12/08/2026-20:16:53] [I] Finished parsing network model. Parse time: 0.0353534
+[12/08/2026-20:16:53] [I] Set shape of input tensor frame for optimization profile 0 to: MIN=32x3x224x224 OPT=32x3x224x224 MAX=32x3x224x224
+[12/08/2026-20:16:53] [I] Set shape of input tensor mel for optimization profile 0 to: MIN=32x1x128x128 OPT=32x1x128x128 MAX=32x1x128x128
+[12/08/2026-20:16:53] [I] [TRT] Local timing cache in use. Profiling results in this builder pass will not be stored.
+[12/08/2026-20:18:52] [I] [TRT] Detected 2 inputs and 1 output network tensors.
+[12/08/2026-20:18:55] [I] [TRT] Total Host Persistent Memory: 136400
+[12/08/2026-20:18:55] [I] [TRT] Total Device Persistent Memory: 0
+[12/08/2026-20:18:55] [I] [TRT] Total Scratch Memory: 81920
+[12/08/2026-20:18:55] [I] [TRT] [BlockAssignment] Started assigning block shifts. This will take 28 steps to complete.
+[12/08/2026-20:18:55] [I] [TRT] [BlockAssignment] Algorithm ShiftNTopDown took 0.481809ms to assign 5 blocks to 28 nodes requiring 83361792 bytes.
+[12/08/2026-20:18:55] [I] [TRT] Total Activation Memory: 83361792
+[12/08/2026-20:18:55] [I] [TRT] Total Weights Memory: 23142784
+[12/08/2026-20:18:55] [I] [TRT] Engine generation completed in 121.915 seconds.
+[12/08/2026-20:18:55] [I] [TRT] [MemUsageStats] Peak memory usage of TRT CPU/GPU memory allocators: CPU 4 MiB, GPU 196 MiB
+[12/08/2026-20:18:55] [I] [TRT] [MemUsageStats] Peak memory usage during Engine building and serialization: CPU: 1643 MiB
+[12/08/2026-20:18:55] [I] Engine built in 121.937 sec.
+[12/08/2026-20:18:55] [I] Created engine with size: 22.4304 MiB
+[12/08/2026-20:18:55] [I] [TRT] Loaded engine size: 22 MiB
+[12/08/2026-20:18:55] [I] Engine deserialized in 0.0246157 sec.
+[12/08/2026-20:18:55] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +79, now: CPU 0, GPU 101 (MiB)
+[12/08/2026-20:18:55] [I] Setting persistentCacheLimit to 0 bytes.
+[12/08/2026-20:18:55] [I] Created execution context with device memory size: 79.5 MiB
+[12/08/2026-20:18:55] [I] Using random values for input frame
+[12/08/2026-20:18:55] [I] Input binding for frame with dimensions 32x3x224x224 is created.
+[12/08/2026-20:18:55] [I] Using random values for input mel
+[12/08/2026-20:18:55] [I] Input binding for mel with dimensions 32x1x128x128 is created.
+[12/08/2026-20:18:55] [I] Output binding for logits with dimensions 32x4 is created.
+[12/08/2026-20:18:55] [I] Starting inference
+[12/08/2026-20:18:59] [I] Warmup completed 17 queries over 200 ms
+[12/08/2026-20:18:59] [I] Timing trace has 257 queries over 3.03425 s
+[12/08/2026-20:18:59] [I] 
+[12/08/2026-20:18:59] [I] === Trace details ===
+[12/08/2026-20:18:59] [I] Trace averages of 10 runs:
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.756 ms - Host latency: 13.0278 ms (enqueue 0.264033 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.7644 ms - Host latency: 13.0339 ms (enqueue 0.2616 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.7673 ms - Host latency: 13.0355 ms (enqueue 0.259848 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.762 ms - Host latency: 13.0333 ms (enqueue 0.261267 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.7583 ms - Host latency: 13.0237 ms (enqueue 0.258606 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.7588 ms - Host latency: 13.0302 ms (enqueue 0.261987 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.7634 ms - Host latency: 13.033 ms (enqueue 0.263562 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.7576 ms - Host latency: 13.0276 ms (enqueue 0.258966 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.745 ms - Host latency: 13.0208 ms (enqueue 0.264868 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.7649 ms - Host latency: 13.0352 ms (enqueue 0.26189 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.7648 ms - Host latency: 13.0342 ms (enqueue 0.264917 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.7513 ms - Host latency: 13.0176 ms (enqueue 0.263574 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.7574 ms - Host latency: 13.0292 ms (enqueue 0.260278 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.7619 ms - Host latency: 13.0308 ms (enqueue 0.26217 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.7596 ms - Host latency: 13.0305 ms (enqueue 0.259766 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.7617 ms - Host latency: 13.0306 ms (enqueue 0.261475 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.7618 ms - Host latency: 13.0339 ms (enqueue 0.264941 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.7535 ms - Host latency: 13.0251 ms (enqueue 0.262256 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.7599 ms - Host latency: 13.029 ms (enqueue 0.263525 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.7611 ms - Host latency: 13.0292 ms (enqueue 0.262769 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.7631 ms - Host latency: 13.0407 ms (enqueue 0.275757 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.7639 ms - Host latency: 13.0314 ms (enqueue 0.262891 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.7459 ms - Host latency: 13.0136 ms (enqueue 0.259912 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.7547 ms - Host latency: 13.0262 ms (enqueue 0.266064 ms)
+[12/08/2026-20:18:59] [I] Average on 10 runs - GPU latency: 11.7626 ms - Host latency: 13.0322 ms (enqueue 0.261377 ms)
+[12/08/2026-20:18:59] [I] 
+[12/08/2026-20:18:59] [I] === Performance summary ===
+[12/08/2026-20:18:59] [I] Throughput: 84.6998 qps
+[12/08/2026-20:18:59] [I] Latency: min = 12.803 ms, max = 13.0718 ms, mean = 13.0282 ms, median = 13.0305 ms, percentile(90%) = 13.0496 ms, percentile(95%) = 13.054 ms, percentile(99%) = 13.0696 ms
+[12/08/2026-20:18:59] [I] Enqueue Time: min = 0.25354 ms, max = 0.362305 ms, mean = 0.262873 ms, median = 0.260498 ms, percentile(90%) = 0.270264 ms, percentile(95%) = 0.282745 ms, percentile(99%) = 0.292969 ms
+[12/08/2026-20:18:59] [I] H2D Latency: min = 1.24469 ms, max = 1.28418 ms, mean = 1.26429 ms, median = 1.26294 ms, percentile(90%) = 1.27466 ms, percentile(95%) = 1.27698 ms, percentile(99%) = 1.28296 ms
+[12/08/2026-20:18:59] [I] GPU Compute Time: min = 11.5359 ms, max = 11.8071 ms, mean = 11.7582 ms, median = 11.7598 ms, percentile(90%) = 11.7788 ms, percentile(95%) = 11.7842 ms, percentile(99%) = 11.797 ms
+[12/08/2026-20:18:59] [I] D2H Latency: min = 0.00292969 ms, max = 0.00732422 ms, mean = 0.00575405 ms, median = 0.00585938 ms, percentile(90%) = 0.00646973 ms, percentile(95%) = 0.00662231 ms, percentile(99%) = 0.00708008 ms
+[12/08/2026-20:18:59] [I] Total Host Walltime: 3.03425 s
+[12/08/2026-20:18:59] [I] Total GPU Compute Time: 3.02185 s
+[12/08/2026-20:18:59] [I] Explanations of the performance metrics are printed in the verbose logs.
+[12/08/2026-20:18:59] [I] 
+&&&& PASSED TensorRT.trtexec [TensorRT v100300] # /usr/src/tensorrt/bin/trtexec --onnx=jetson_pack/onnx/baseline_resnet18.onnx --saveEngine=jetson_results/baseline_resnet18_fp16_b32.engine --minShapes=frame:32x3x224x224,mel:32x1x128x128 --optShapes=frame:32x3x224x224,mel:32x1x128x128 --maxShapes=frame:32x3x224x224,mel:32x1x128x128 --fp16

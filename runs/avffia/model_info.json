@@ -1,0 +1,95 @@
+{
+  "models": {
+    "tinyfeeder_stage1_fp32": {
+      "params": 195140,
+      "size_mb": 0.78056,
+      "flops": 364833280,
+      "host_cpu_latency_ms": 10.131254442967474
+    },
+    "tinyfeeder_stage2_qat": {
+      "params": 195140,
+      "size_mb": 0.196496,
+      "flops": 364833280,
+      "host_cpu_latency_ms": 9.694992564618587
+    },
+    "tinyfeeder_final": {
+      "params": 195140,
+      "size_mb": 0.196496,
+      "flops": 364833280,
+      "host_cpu_latency_ms": 9.916518465615809
+    },
+    "teacher_resnest50d": {
+      "params": 25831780,
+      "size_mb": 103.32712,
+      "flops": 10853849088,
+      "host_cpu_latency_ms": 181.3163500628434
+    },
+    "teacher_swin_tiny_patch4_window7_224": {
+      "params": 27911774,
+      "size_mb": 111.647096,
+      "flops": 199368704,
+      "host_cpu_latency_ms": 116.40218499815091
+    },
+    "teacher_convnext_base": {
+      "params": 87959908,
+      "size_mb": 351.839632,
+      "flops": 1395527680,
+      "host_cpu_latency_ms": 346.91993152955547
+    },
+    "baseline_mobilenet_v3_large": {
+      "params": 3365140,
+      "size_mb": 13.46056,
+      "flops": 543777152,
+      "host_cpu_latency_ms": 14.659465057775378
+    },
+    "baseline_efficientnet_b0": {
+      "params": 4402016,
+      "size_mb": 17.608064,
+      "flops": 884687296,
+      "host_cpu_latency_ms": 25.681902014184743
+    },
+    "baseline_shufflenet_v2_x1_0": {
+      "params": 1647048,
+      "size_mb": 6.588192,
+      "flops": 403383728,
+      "host_cpu_latency_ms": 13.41983547899872
+    },
+    "baseline_resnet18": {
+      "params": 11567908,
+      "size_mb": 46.271632,
+      "flops": 3742734336,
+      "host_cpu_latency_ms": 49.8539789696224
+    },
+    "scratch_mobilenet_v3_large": {
+      "params": 3365140,
+      "size_mb": 13.46056,
+      "flops": 543777152,
+      "host_cpu_latency_ms": 14.371734054293483
+    },
+    "scratch_efficientnet_b0": {
+      "params": 4402016,
+      "size_mb": 17.608064,
+      "flops": 884687296,
+      "host_cpu_latency_ms": 25.07968951249495
+    },
+    "scratch_shufflenet_v2_x1_0": {
+      "params": 1647048,
+      "size_mb": 6.588192,
+      "flops": 403383728,
+      "host_cpu_latency_ms": 12.837038491852582
+    },
+    "scratch_resnet18": {
+      "params": 11567908,
+      "size_mb": 46.271632,
+      "flops": 3742734336,
+      "host_cpu_latency_ms": 50.73593696579337
+    }
+  },
+  "params_breakdown": {
+    "visual": 57920,
+    "acoustic": 115776,
+    "fusion": 21444,
+    "total": 195140
+  },
+  "data": "data/avffia/avffia_224.npz"
+}

@@ -1,0 +1,10005 @@
+{
+  "predictor": {
+    "n_profiled": 300,
+    "holdout_mape_pct": 7.146589550651824,
+    "regressor": "XGBoost",
+    "latency_ms_range": [
+      4.331888980232179,
+      33.68560501257889
+    ],
+    "source": "host CPU (not the target device)"
+  },
+  "proxy": {
+    "train_units": 26,
+    "train_samples": 4563,
+    "val_samples": 1061,
+    "epochs": 4,
+    "lr": 0.003,
+    "weight_sharing": false,
+    "search_hours": 0.8516262384255727,
+    "device": "cuda"
+  },
+  "history": [
+    {
+      "generation": 1,
+      "evaluated": 31,
+      "front_size": 7,
+      "best_acc": 0.6635249764373233,
+      "sec": 271.4140441417694
+    },
+    {
+      "generation": 2,
+      "evaluated": 45,
+      "front_size": 7,
+      "best_acc": 0.6635249764373233,
+      "sec": 258.1262950897217
+    },
+    {
+      "generation": 3,
+      "evaluated": 58,
+      "front_size": 4,
+      "best_acc": 0.6635249764373233,
+      "sec": 237.8131115436554
+    },
+    {
+      "generation": 4,
+      "evaluated": 69,
+      "front_size": 6,
+      "best_acc": 0.6635249764373233,
+      "sec": 209.52304863929749
+    },
+    {
+      "generation": 5,
+      "evaluated": 84,
+      "front_size": 7,
+      "best_acc": 0.6635249764373233,
+      "sec": 254.45170950889587
+    },
+    {
+      "generation": 6,
+      "evaluated": 100,
+      "front_size": 8,
+      "best_acc": 0.6635249764373233,
+      "sec": 257.7776415348053
+    },
+    {
+      "generation": 7,
+      "evaluated": 113,
+      "front_size": 11,
+      "best_acc": 0.6635249764373233,
+      "sec": 216.04041481018066
+    },
+    {
+      "generation": 8,
+      "evaluated": 128,
+      "front_size": 7,
+      "best_acc": 0.6635249764373233,
+      "sec": 246.28958582878113
+    },
+    {
+      "generation": 9,
+      "evaluated": 144,
+      "front_size": 8,
+      "best_acc": 0.6635249764373233,
+      "sec": 278.6496253013611
+    },
+    {
+      "generation": 10,
+      "evaluated": 159,
+      "front_size": 8,
+      "best_acc": 0.6635249764373233,
+      "sec": 275.7201898097992
+    },
+    {
+      "generation": 11,
+      "evaluated": 173,
+      "front_size": 11,
+      "best_acc": 0.6635249764373233,
+      "sec": 247.22084307670593
+    }
+  ],
+  "evaluated": [
+    {
+      "arch": [
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 48,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.5598491988689915,
+      "pred_latency_ms": 15.32275104522705,
+      "params": 183188
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.590951932139491,
+      "pred_latency_ms": 20.975975036621094,
+      "params": 203108
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.6163996229971724,
+      "pred_latency_ms": 24.918485641479492,
+      "params": 197076
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 2,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.6107445805843544,
+      "pred_latency_ms": 18.98871421813965,
+      "params": 199820
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.6079170593779454,
+      "pred_latency_ms": 20.19752311706543,
+      "params": 177276
+    },
+    {
+      "arch": [
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.6041470311027333,
+      "pred_latency_ms": 11.90703296661377,
+      "params": 180984
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 4,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.6098020735155514,
+      "pred_latency_ms": 21.9749755859375,
+      "params": 188620
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 4,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.6258246936852027,
+      "pred_latency_ms": 15.810203552246094,
+      "params": 229732
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5645617342130066,
+      "pred_latency_ms": 10.47836971282959,
+      "params": 178468
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5758718190386428,
+      "pred_latency_ms": 14.640825271606445,
+      "params": 157148
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 24,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 48,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 48,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": true
+        }
+      ],
+      "acc": 0.6050895381715363,
+      "pred_latency_ms": 6.828185081481934,
+      "params": 308494
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5768143261074458,
+      "pred_latency_ms": 18.032602310180664,
+      "params": 170452
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.6126295947219604,
+      "pred_latency_ms": 6.725940227508545,
+      "params": 214836
+    },
+    {
+      "arch": [
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.6239396795475967,
+      "pred_latency_ms": 28.605754852294922,
+      "params": 203204
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 24,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.644674835061263,
+      "pred_latency_ms": 6.246456146240234,
+      "params": 157696
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5645617342130066,
+      "pred_latency_ms": 6.00185489654541,
+      "params": 182804
+    },
+    {
+      "arch": [
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5975494816211122,
+      "pred_latency_ms": 11.796753883361816,
+      "params": 168520
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5796418473138548,
+      "pred_latency_ms": 14.51024055480957,
+      "params": 182932
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5702167766258247,
+      "pred_latency_ms": 5.843994140625,
+      "params": 178828
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5768143261074458,
+      "pred_latency_ms": 18.470279693603516,
+      "params": 164276
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 2,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.6116870876531574,
+      "pred_latency_ms": 7.82810640335083,
+      "params": 173366
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5475966069745523,
+      "pred_latency_ms": 5.197983741760254,
+      "params": 153932
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.6635249764373233,
+      "pred_latency_ms": 20.717226028442383,
+      "params": 195140
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.5824693685202639,
+      "pred_latency_ms": 7.243520259857178,
+      "params": 199284
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.6116870876531574,
+      "pred_latency_ms": 5.75795841217041,
+      "params": 185188
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5645617342130066,
+      "pred_latency_ms": 11.349748611450195,
+      "params": 185732
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.590009425070688,
+      "pred_latency_ms": 10.575069427490234,
+      "params": 170804
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.5721017907634307,
+      "pred_latency_ms": 5.88813591003418,
+      "params": 171852
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.5956644674835061,
+      "pred_latency_ms": 16.7183837890625,
+      "params": 194588
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.6380772855796418,
+      "pred_latency_ms": 12.99838638305664,
+      "params": 199600
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.5984919886899152,
+      "pred_latency_ms": 18.294097900390625,
+      "params": 224052
+    },
+    {
+      "arch": [
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.590951932139491,
+      "pred_latency_ms": 21.796186447143555,
+      "params": 164084
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.5711592836946278,
+      "pred_latency_ms": 5.464013576507568,
+      "params": 173918
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.5984919886899152,
+      "pred_latency_ms": 12.722129821777344,
+      "params": 212292
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 48,
+          "se": true
+        }
+      ],
+      "acc": 0.6201696512723845,
+      "pred_latency_ms": 12.351024627685547,
+      "params": 169572
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.5984919886899152,
+      "pred_latency_ms": 7.606125354766846,
+      "params": 205344
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 4,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.6220546654099905,
+      "pred_latency_ms": 18.985803604125977,
+      "params": 211900
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.590951932139491,
+      "pred_latency_ms": 13.549346923828125,
+      "params": 176204
+    },
+    {
+      "arch": [
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 24,
+          "se": true
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.5871819038642789,
+      "pred_latency_ms": 22.779991149902344,
+      "params": 185124
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.6022620169651273,
+      "pred_latency_ms": 11.494346618652344,
+      "params": 160598
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.588124410933082,
+      "pred_latency_ms": 7.610915660858154,
+      "params": 178020
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 24,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.590009425070688,
+      "pred_latency_ms": 6.4722089767456055,
+      "params": 162824
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 4,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.589066918001885,
+      "pred_latency_ms": 4.964205265045166,
+      "params": 171884
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5721017907634307,
+      "pred_latency_ms": 13.651644706726074,
+      "params": 170228
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.6380772855796418,
+      "pred_latency_ms": 22.461204528808594,
+      "params": 203204
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": true
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.6135721017907634,
+      "pred_latency_ms": 6.363622188568115,
+      "params": 156632
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.5749293119698398,
+      "pred_latency_ms": 7.571203708648682,
+      "params": 183782
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.5721017907634307,
+      "pred_latency_ms": 4.808115005493164,
+      "params": 174452
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.6578699340245052,
+      "pred_latency_ms": 22.839183807373047,
+      "params": 200772
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5975494816211122,
+      "pred_latency_ms": 22.912769317626953,
+      "params": 198436
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.5532516493873704,
+      "pred_latency_ms": 12.807788848876953,
+      "params": 183178
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 24,
+          "se": true
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 24,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.5824693685202639,
+      "pred_latency_ms": 6.466597080230713,
+      "params": 178384
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 4,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5834118755890669,
+      "pred_latency_ms": 5.579493045806885,
+      "params": 172236
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 4,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5758718190386428,
+      "pred_latency_ms": 12.928620338439941,
+      "params": 173292
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.5749293119698398,
+      "pred_latency_ms": 5.807511329650879,
+      "params": 172108
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.590009425070688,
+      "pred_latency_ms": 6.811496734619141,
+      "params": 173452
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.6361922714420358,
+      "pred_latency_ms": 4.882782459259033,
+      "params": 146252
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5786993402450519,
+      "pred_latency_ms": 21.759971618652344,
+      "params": 191324
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 24,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 24,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5758718190386428,
+      "pred_latency_ms": 10.888854026794434,
+      "params": 168142
+    },
+    {
+      "arch": [
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5692742695570217,
+      "pred_latency_ms": 14.386238098144531,
+      "params": 194192
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5494816211121584,
+      "pred_latency_ms": 4.9536027908325195,
+      "params": 163164
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.589066918001885,
+      "pred_latency_ms": 7.2446980476379395,
+      "params": 176228
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.6079170593779454,
+      "pred_latency_ms": 25.75484848022461,
+      "params": 197164
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.6145146088595664,
+      "pred_latency_ms": 17.764568328857422,
+      "params": 156284
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.6361922714420358,
+      "pred_latency_ms": 16.423259735107422,
+      "params": 165748
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 48,
+          "se": true
+        }
+      ],
+      "acc": 0.5768143261074458,
+      "pred_latency_ms": 11.401422500610352,
+      "params": 176216
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.6201696512723845,
+      "pred_latency_ms": 21.341230392456055,
+      "params": 190948
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5626767200754006,
+      "pred_latency_ms": 5.915407180786133,
+      "params": 166788
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.6013195098963242,
+      "pred_latency_ms": 12.681639671325684,
+      "params": 191988
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.6022620169651273,
+      "pred_latency_ms": 5.012732982635498,
+      "params": 167516
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5815268614514609,
+      "pred_latency_ms": 5.648958683013916,
+      "params": 150352
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 24,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.6239396795475967,
+      "pred_latency_ms": 5.8455634117126465,
+      "params": 174104
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 48,
+          "se": true
+        }
+      ],
+      "acc": 0.6173421300659755,
+      "pred_latency_ms": 12.184887886047363,
+      "params": 172348
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": true
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.6145146088595664,
+      "pred_latency_ms": 12.283245086669922,
+      "params": 199748
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5626767200754006,
+      "pred_latency_ms": 10.75052261352539,
+      "params": 158468
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.5617342130065975,
+      "pred_latency_ms": 11.012958526611328,
+      "params": 180468
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5824693685202639,
+      "pred_latency_ms": 4.85024356842041,
+      "params": 152668
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.6022620169651273,
+      "pred_latency_ms": 12.053946495056152,
+      "params": 152332
+    },
+    {
+      "arch": [
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 24,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5994344957587182,
+      "pred_latency_ms": 19.3267765045166,
+      "params": 171096
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.6606974552309143,
+      "pred_latency_ms": 4.851408958435059,
+      "params": 156028
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.6248821866163996,
+      "pred_latency_ms": 8.663799285888672,
+      "params": 174508
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5607917059377945,
+      "pred_latency_ms": 4.917815208435059,
+      "params": 148076
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 32,
+          "se": true
+        }
+      ],
+      "acc": 0.6286522148916117,
+      "pred_latency_ms": 22.972402572631836,
+      "params": 215732
+    },
+    {
+      "arch": [
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.6286522148916117,
+      "pred_latency_ms": 11.16525936126709,
+      "params": 175564
+    },
+    {
+      "arch": [
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5692742695570217,
+      "pred_latency_ms": 16.83742904663086,
+      "params": 156484
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.6116870876531574,
+      "pred_latency_ms": 5.412665367126465,
+      "params": 152396
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5636192271442035,
+      "pred_latency_ms": 4.658308982849121,
+      "params": 157500
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5947219604147032,
+      "pred_latency_ms": 5.388016223907471,
+      "params": 171716
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5749293119698398,
+      "pred_latency_ms": 4.979611873626709,
+      "params": 163020
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.5664467483506126,
+      "pred_latency_ms": 4.968085765838623,
+      "params": 177468
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5937794533459001,
+      "pred_latency_ms": 5.46980619430542,
+      "params": 173200
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.6201696512723845,
+      "pred_latency_ms": 10.217287063598633,
+      "params": 162396
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.590951932139491,
+      "pred_latency_ms": 5.722989082336426,
+      "params": 183836
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5852968897266729,
+      "pred_latency_ms": 11.983878135681152,
+      "params": 164276
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5956644674835061,
+      "pred_latency_ms": 5.301921844482422,
+      "params": 150336
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5815268614514609,
+      "pred_latency_ms": 12.446950912475586,
+      "params": 158556
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5805843543826579,
+      "pred_latency_ms": 6.106924533843994,
+      "params": 170072
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.5824693685202639,
+      "pred_latency_ms": 12.962238311767578,
+      "params": 180516
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5834118755890669,
+      "pred_latency_ms": 7.133758068084717,
+      "params": 184116
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5852968897266729,
+      "pred_latency_ms": 5.138068199157715,
+      "params": 183820
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.6107445805843544,
+      "pred_latency_ms": 20.096139907836914,
+      "params": 185964
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.592836946277097,
+      "pred_latency_ms": 5.4361677169799805,
+      "params": 161436
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5786993402450519,
+      "pred_latency_ms": 14.005903244018555,
+      "params": 159468
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.5975494816211122,
+      "pred_latency_ms": 4.902639389038086,
+      "params": 177724
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.6569274269557022,
+      "pred_latency_ms": 24.241899490356445,
+      "params": 188660
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.590009425070688,
+      "pred_latency_ms": 7.49113655090332,
+      "params": 177912
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5749293119698398,
+      "pred_latency_ms": 4.827871322631836,
+      "params": 166476
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.5702167766258247,
+      "pred_latency_ms": 13.3109712600708,
+      "params": 170588
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.6324222431668237,
+      "pred_latency_ms": 4.9286322593688965,
+      "params": 148500
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5947219604147032,
+      "pred_latency_ms": 5.6277947425842285,
+      "params": 176284
+    },
+    {
+      "arch": [
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5673892554194157,
+      "pred_latency_ms": 12.051955223083496,
+      "params": 150524
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5692742695570217,
+      "pred_latency_ms": 5.883205413818359,
+      "params": 164484
+    },
+    {
+      "arch": [
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5702167766258247,
+      "pred_latency_ms": 10.313703536987305,
+      "params": 159228
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.58435438265787,
+      "pred_latency_ms": 4.535098552703857,
+      "params": 150036
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.6211121583411876,
+      "pred_latency_ms": 14.859847068786621,
+      "params": 155148
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.586239396795476,
+      "pred_latency_ms": 7.400364398956299,
+      "params": 185876
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 4,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.5636192271442035,
+      "pred_latency_ms": 19.949003219604492,
+      "params": 177252
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.588124410933082,
+      "pred_latency_ms": 17.32209014892578,
+      "params": 160676
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.590951932139491,
+      "pred_latency_ms": 15.831942558288574,
+      "params": 170556
+    },
+    {
+      "arch": [
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.58435438265787,
+      "pred_latency_ms": 11.852269172668457,
+      "params": 167644
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 48,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5636192271442035,
+      "pred_latency_ms": 4.73401403427124,
+      "params": 165900
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5749293119698398,
+      "pred_latency_ms": 18.409912109375,
+      "params": 156636
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5730442978322338,
+      "pred_latency_ms": 9.809422492980957,
+      "params": 178420
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.5937794533459001,
+      "pred_latency_ms": 5.368291854858398,
+      "params": 179484
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5560791705937794,
+      "pred_latency_ms": 4.683061122894287,
+      "params": 151020
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.5984919886899152,
+      "pred_latency_ms": 4.769310474395752,
+      "params": 165972
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 2,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5777568331762488,
+      "pred_latency_ms": 5.140667915344238,
+      "params": 176780
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5617342130065975,
+      "pred_latency_ms": 4.584410190582275,
+      "params": 152388
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5824693685202639,
+      "pred_latency_ms": 4.52918004989624,
+      "params": 144460
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.5739868049010367,
+      "pred_latency_ms": 4.9802021980285645,
+      "params": 177654
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.6211121583411876,
+      "pred_latency_ms": 21.107866287231445,
+      "params": 190276
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5494816211121584,
+      "pred_latency_ms": 20.855703353881836,
+      "params": 182396
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.586239396795476,
+      "pred_latency_ms": 4.631878852844238,
+      "params": 151276
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5617342130065975,
+      "pred_latency_ms": 20.57025146484375,
+      "params": 170972
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.6060320452403393,
+      "pred_latency_ms": 4.627499580383301,
+      "params": 149092
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.5815268614514609,
+      "pred_latency_ms": 5.040685176849365,
+      "params": 169540
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.5947219604147032,
+      "pred_latency_ms": 4.965993881225586,
+      "params": 163750
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5947219604147032,
+      "pred_latency_ms": 5.117611408233643,
+      "params": 146508
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.6192271442035815,
+      "pred_latency_ms": 17.492416381835938,
+      "params": 158492
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.5871819038642789,
+      "pred_latency_ms": 12.612344741821289,
+      "params": 177004
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5711592836946278,
+      "pred_latency_ms": 4.570250511169434,
+      "params": 151452
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.5655042412818096,
+      "pred_latency_ms": 7.473779678344727,
+      "params": 192420
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 24,
+          "se": true
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.6003770028275212,
+      "pred_latency_ms": 5.7975592613220215,
+      "params": 156404
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 24,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5805843543826579,
+      "pred_latency_ms": 12.952460289001465,
+      "params": 164140
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5749293119698398,
+      "pred_latency_ms": 15.228927612304688,
+      "params": 181844
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5834118755890669,
+      "pred_latency_ms": 18.465805053710938,
+      "params": 180604
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 4,
+          "s": 2,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5824693685202639,
+      "pred_latency_ms": 4.649974346160889,
+      "params": 153308
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5994344957587182,
+      "pred_latency_ms": 4.768069267272949,
+      "params": 153436
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.590951932139491,
+      "pred_latency_ms": 5.1568684577941895,
+      "params": 158732
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5739868049010367,
+      "pred_latency_ms": 24.835237503051758,
+      "params": 180988
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.586239396795476,
+      "pred_latency_ms": 12.99051570892334,
+      "params": 181396
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5937794533459001,
+      "pred_latency_ms": 22.7342529296875,
+      "params": 188108
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.5984919886899152,
+      "pred_latency_ms": 15.568836212158203,
+      "params": 215780
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5702167766258247,
+      "pred_latency_ms": 4.5363593101501465,
+      "params": 146116
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5721017907634307,
+      "pred_latency_ms": 12.136993408203125,
+      "params": 152588
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5702167766258247,
+      "pred_latency_ms": 17.939138412475586,
+      "params": 170132
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5560791705937794,
+      "pred_latency_ms": 9.767684936523438,
+      "params": 148932
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5749293119698398,
+      "pred_latency_ms": 12.0624418258667,
+      "params": 153900
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5730442978322338,
+      "pred_latency_ms": 4.921448707580566,
+      "params": 156388
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.6022620169651273,
+      "pred_latency_ms": 5.048100471496582,
+      "params": 160756
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": true
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 24,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5749293119698398,
+      "pred_latency_ms": 22.518802642822266,
+      "params": 165044
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5721017907634307,
+      "pred_latency_ms": 4.789918422698975,
+      "params": 151588
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.6060320452403393,
+      "pred_latency_ms": 4.839156627655029,
+      "params": 145572
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5692742695570217,
+      "pred_latency_ms": 11.193609237670898,
+      "params": 164580
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5805843543826579,
+      "pred_latency_ms": 4.729630470275879,
+      "params": 155948
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.6126295947219604,
+      "pred_latency_ms": 17.168548583984375,
+      "params": 150004
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 4,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 64,
+          "se": false
+        }
+      ],
+      "acc": 0.5768143261074458,
+      "pred_latency_ms": 9.904577255249023,
+      "params": 149172
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 64,
+          "se": true
+        }
+      ],
+      "acc": 0.5871819038642789,
+      "pred_latency_ms": 17.265411376953125,
+      "params": 196924
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.6258246936852027,
+      "pred_latency_ms": 17.540874481201172,
+      "params": 161436
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": true
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.590009425070688,
+      "pred_latency_ms": 5.740835189819336,
+      "params": 171156
+    },
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5815268614514609,
+      "pred_latency_ms": 17.072040557861328,
+      "params": 151716
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.5824693685202639,
+      "pred_latency_ms": 4.656210422515869,
+      "params": 155156
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 4,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": true
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.648444863336475,
+      "pred_latency_ms": 6.218707084655762,
+      "params": 162428
+    }
+  ],
+  "pareto": [
+    {
+      "arch": [
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "MBConv",
+          "k": 3,
+          "e": 3,
+          "s": 1,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 6,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.6635249764373233,
+      "pred_latency_ms": 20.717226028442383,
+      "params": 195140
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.6361922714420358,
+      "pred_latency_ms": 4.882782459259033,
+      "params": 146252
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 6,
+          "s": 2,
+          "c": 32,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.6606974552309143,
+      "pred_latency_ms": 4.851408958435059,
+      "params": 156028
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 5,
+          "e": 3,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.58435438265787,
+      "pred_latency_ms": 4.535098552703857,
+      "params": 150036
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.5824693685202639,
+      "pred_latency_ms": 4.52918004989624,
+      "params": 144460
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 1,
+          "c": 48,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 5,
+          "e": 1,
+          "s": 2,
+          "c": 48,
+          "se": false
+        }
+      ],
+      "acc": 0.6060320452403393,
+      "pred_latency_ms": 4.627499580383301,
+      "params": 149092
+    },
+    {
+      "arch": [
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "IR",
+          "k": 3,
+          "e": 3,
+          "s": 2,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 16,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 1,
+          "c": 24,
+          "se": false
+        },
+        {
+          "type": "DWSep",
+          "k": 3,
+          "e": 1,
+          "s": 2,
+          "c": 32,
+          "se": false
+        }
+      ],
+      "acc": 0.6060320452403393,
+      "pred_latency_ms": 4.839156627655029,
+      "params": 145572
+    }
+  ]
+}

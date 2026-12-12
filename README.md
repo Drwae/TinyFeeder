@@ -1,6 +1,6 @@
 # TinyFeeder
 
-**Hardware-aware neural architecture search, mixed-precision quantization-aware training and multi-teacher distillation for multimodal fish feeding-intensity recognition on edge devices.**
+**Compact audio-visual fish feeding intensity recognition for edge devices, evaluated by session-level cross-validation on the public AV-FFIA dataset.**
 
 [![tests](https://github.com/Drwae/TinyFeeder/actions/workflows/ci.yml/badge.svg)](https://github.com/Drwae/TinyFeeder/actions/workflows/ci.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23640937.svg)](https://doi.org/10.5281/zenodo.23640937)
@@ -9,9 +9,9 @@
 Reference implementation of
 
 > W. M. Elmessery, A. M. Alnemari, H. A. Hassanien, A. O. Abbas, A. T. Mansour, M. Ashour, F. M. Gebru, M. M. Mahmoud.
-> *Tiny Feeder: Hardware-Aware Neural Architecture Search for Ultra-Lightweight Fish Feeding Intensity Recognition on Edge Devices.* Scientific Reports (2026).
+> *Compact audio visual fish feeding intensity recognition for edge devices under session level cross validation.* Scientific Reports (under revision, 2026).
 
-TinyFeeder classifies fish feeding intensity (none / weak / medium / strong) from a synchronized RGB frame and an underwater-acoustic log-Mel spectrogram, and is compressed in three stages so that it runs in real time on a Jetson Nano, Raspberry Pi 4 or Coral Edge TPU.
+TinyFeeder classifies fish feeding intensity (none / weak / medium / strong) from a synchronized RGB frame and an underwater-acoustic log-Mel spectrogram (428,068 parameters, 0.45 MB with mixed INT8/FP16 weights). Release 2.0.0 contains everything needed to regenerate the article's tables: per-fold predictions of every model (`runs/cv`, `runs/cv_full`), the single-split runs (`runs/avffia*`), the final TinyFeeder weights, and the raw Jetson Orin NX 16 GB benchmark logs (`runs/jetson_orin_nx`).
 
 ![pipeline](docs/figures/samples.png)
 

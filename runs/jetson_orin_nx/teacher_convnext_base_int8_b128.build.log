@@ -1,0 +1,168 @@
+&&&& RUNNING TensorRT.trtexec [TensorRT v100300] # /usr/src/tensorrt/bin/trtexec --onnx=jetson_pack/onnx/teacher_convnext_base.onnx --saveEngine=jetson_results/teacher_convnext_base_int8_b128.engine --minShapes=frame:128x3x224x224,mel:128x1x128x128 --optShapes=frame:128x3x224x224,mel:128x1x128x128 --maxShapes=frame:128x3x224x224,mel:128x1x128x128 --int8 --fp16
+[12/09/2026-03:11:31] [I] === Model Options ===
+[12/09/2026-03:11:31] [I] Format: ONNX
+[12/09/2026-03:11:31] [I] Model: jetson_pack/onnx/teacher_convnext_base.onnx
+[12/09/2026-03:11:31] [I] Output:
+[12/09/2026-03:11:31] [I] === Build Options ===
+[12/09/2026-03:11:31] [I] Memory Pools: workspace: default, dlaSRAM: default, dlaLocalDRAM: default, dlaGlobalDRAM: default, tacticSharedMem: default
+[12/09/2026-03:11:31] [I] avgTiming: 8
+[12/09/2026-03:11:31] [I] Precision: FP32+FP16+INT8
+[12/09/2026-03:11:31] [I] LayerPrecisions: 
+[12/09/2026-03:11:31] [I] Layer Device Types: 
+[12/09/2026-03:11:31] [I] Calibration: Dynamic
+[12/09/2026-03:11:31] [I] Refit: Disabled
+[12/09/2026-03:11:31] [I] Strip weights: Disabled
+[12/09/2026-03:11:31] [I] Version Compatible: Disabled
+[12/09/2026-03:11:31] [I] ONNX Plugin InstanceNorm: Disabled
+[12/09/2026-03:11:31] [I] TensorRT runtime: full
+[12/09/2026-03:11:31] [I] Lean DLL Path: 
+[12/09/2026-03:11:31] [I] Tempfile Controls: { in_memory: allow, temporary: allow }
+[12/09/2026-03:11:31] [I] Exclude Lean Runtime: Disabled
+[12/09/2026-03:11:31] [I] Sparsity: Disabled
+[12/09/2026-03:11:31] [I] Safe mode: Disabled
+[12/09/2026-03:11:31] [I] Build DLA standalone loadable: Disabled
+[12/09/2026-03:11:31] [I] Allow GPU fallback for DLA: Disabled
+[12/09/2026-03:11:31] [I] DirectIO mode: Disabled
+[12/09/2026-03:11:31] [I] Restricted mode: Disabled
+[12/09/2026-03:11:31] [I] Skip inference: Disabled
+[12/09/2026-03:11:31] [I] Save engine: jetson_results/teacher_convnext_base_int8_b128.engine
+[12/09/2026-03:11:31] [I] Load engine: 
+[12/09/2026-03:11:31] [I] Profiling verbosity: 0
+[12/09/2026-03:11:31] [I] Tactic sources: Using default tactic sources
+[12/09/2026-03:11:31] [I] timingCacheMode: local
+[12/09/2026-03:11:31] [I] timingCacheFile: 
+[12/09/2026-03:11:31] [I] Enable Compilation Cache: Enabled
+[12/09/2026-03:11:31] [I] errorOnTimingCacheMiss: Disabled
+[12/09/2026-03:11:31] [I] Preview Features: Use default preview flags.
+[12/09/2026-03:11:31] [I] MaxAuxStreams: -1
+[12/09/2026-03:11:31] [I] BuilderOptimizationLevel: -1
+[12/09/2026-03:11:31] [I] Calibration Profile Index: 0
+[12/09/2026-03:11:31] [I] Weight Streaming: Disabled
+[12/09/2026-03:11:31] [I] Runtime Platform: Same As Build
+[12/09/2026-03:11:31] [I] Debug Tensors: 
+[12/09/2026-03:11:31] [I] Input(s)s format: fp32:CHW
+[12/09/2026-03:11:31] [I] Output(s)s format: fp32:CHW
+[12/09/2026-03:11:31] [I] Input build shape (profile 0): frame=128x3x224x224+128x3x224x224+128x3x224x224
+[12/09/2026-03:11:31] [I] Input build shape (profile 0): mel=128x1x128x128+128x1x128x128+128x1x128x128
+[12/09/2026-03:11:31] [I] Input calibration shapes: model
+[12/09/2026-03:11:31] [I] === System Options ===
+[12/09/2026-03:11:31] [I] Device: 0
+[12/09/2026-03:11:31] [I] DLACore: 
+[12/09/2026-03:11:31] [I] Plugins:
+[12/09/2026-03:11:31] [I] setPluginsToSerialize:
+[12/09/2026-03:11:31] [I] dynamicPlugins:
+[12/09/2026-03:11:31] [I] ignoreParsedPluginLibs: 0
+[12/09/2026-03:11:31] [I] 
+[12/09/2026-03:11:31] [I] === Inference Options ===
+[12/09/2026-03:11:31] [I] Batch: Explicit
+[12/09/2026-03:11:31] [I] Input inference shape : mel=128x1x128x128
+[12/09/2026-03:11:31] [I] Input inference shape : frame=128x3x224x224
+[12/09/2026-03:11:31] [I] Iterations: 10
+[12/09/2026-03:11:31] [I] Duration: 3s (+ 200ms warm up)
+[12/09/2026-03:11:31] [I] Sleep time: 0ms
+[12/09/2026-03:11:31] [I] Idle time: 0ms
+[12/09/2026-03:11:31] [I] Inference Streams: 1
+[12/09/2026-03:11:31] [I] ExposeDMA: Disabled
+[12/09/2026-03:11:31] [I] Data transfers: Enabled
+[12/09/2026-03:11:31] [I] Spin-wait: Disabled
+[12/09/2026-03:11:31] [I] Multithreading: Disabled
+[12/09/2026-03:11:31] [I] CUDA Graph: Disabled
+[12/09/2026-03:11:31] [I] Separate profiling: Disabled
+[12/09/2026-03:11:31] [I] Time Deserialize: Disabled
+[12/09/2026-03:11:31] [I] Time Refit: Disabled
+[12/09/2026-03:11:31] [I] NVTX verbosity: 0
+[12/09/2026-03:11:31] [I] Persistent Cache Ratio: 0
+[12/09/2026-03:11:31] [I] Optimization Profile Index: 0
+[12/09/2026-03:11:31] [I] Weight Streaming Budget: 100.000000%
+[12/09/2026-03:11:31] [I] Inputs:
+[12/09/2026-03:11:31] [I] Debug Tensor Save Destinations:
+[12/09/2026-03:11:31] [I] === Reporting Options ===
+[12/09/2026-03:11:31] [I] Verbose: Disabled
+[12/09/2026-03:11:31] [I] Averages: 10 inferences
+[12/09/2026-03:11:31] [I] Percentiles: 90,95,99
+[12/09/2026-03:11:31] [I] Dump refittable layers:Disabled
+[12/09/2026-03:11:31] [I] Dump output: Disabled
+[12/09/2026-03:11:31] [I] Profile: Disabled
+[12/09/2026-03:11:31] [I] Export timing to JSON file: 
+[12/09/2026-03:11:31] [I] Export output to JSON file: 
+[12/09/2026-03:11:31] [I] Export profile to JSON file: 
+[12/09/2026-03:11:31] [I] 
+[12/09/2026-03:11:31] [I] === Device Information ===
+[12/09/2026-03:11:31] [I] Available Devices: 
+[12/09/2026-03:11:31] [I]   Device 0: "Orin" UUID: GPU-9681d60e-09f7-513e-9562-043b855f137a
+[12/09/2026-03:11:31] [I] Selected Device: Orin
+[12/09/2026-03:11:31] [I] Selected Device ID: 0
+[12/09/2026-03:11:31] [I] Selected Device UUID: GPU-9681d60e-09f7-513e-9562-043b855f137a
+[12/09/2026-03:11:31] [I] Compute Capability: 8.7
+[12/09/2026-03:11:31] [I] SMs: 8
+[12/09/2026-03:11:31] [I] Device Global Memory: 15642 MiB
+[12/09/2026-03:11:31] [I] Shared Memory per SM: 164 KiB
+[12/09/2026-03:11:31] [I] Memory Bus Width: 256 bits (ECC disabled)
+[12/09/2026-03:11:31] [I] Application Compute Clock Rate: 1.173 GHz
+[12/09/2026-03:11:31] [I] Application Memory Clock Rate: 1.173 GHz
+[12/09/2026-03:11:31] [I] 
+[12/09/2026-03:11:31] [I] Note: The application clock rates do not reflect the actual clock rates that the GPU is currently running at.
+[12/09/2026-03:11:31] [I] 
+[12/09/2026-03:11:31] [I] TensorRT version: 10.3.0
+[12/09/2026-03:11:31] [I] Loading standard plugins
+[12/09/2026-03:11:31] [I] [TRT] [MemUsageChange] Init CUDA: CPU +2, GPU +0, now: CPU 31, GPU 4442 (MiB)
+[12/09/2026-03:11:33] [I] [TRT] [MemUsageChange] Init builder kernel library: CPU +928, GPU +751, now: CPU 1002, GPU 5238 (MiB)
+[12/09/2026-03:11:33] [I] Start parsing network model.
+[12/09/2026-03:11:33] [I] [TRT] ----------------------------------------------------------------
+[12/09/2026-03:11:33] [I] [TRT] Input filename:   jetson_pack/onnx/teacher_convnext_base.onnx
+[12/09/2026-03:11:33] [I] [TRT] ONNX IR version:  0.0.8
+[12/09/2026-03:11:33] [I] [TRT] Opset version:    17
+[12/09/2026-03:11:33] [I] [TRT] Producer name:    pytorch
+[12/09/2026-03:11:33] [I] [TRT] Producer version: 2.4.1
+[12/09/2026-03:11:33] [I] [TRT] Domain:           
+[12/09/2026-03:11:33] [I] [TRT] Model version:    0
+[12/09/2026-03:11:33] [I] [TRT] Doc string:       
+[12/09/2026-03:11:33] [I] [TRT] ----------------------------------------------------------------
+[12/09/2026-03:11:33] [I] Finished parsing network model. Parse time: 0.271485
+[12/09/2026-03:11:33] [I] Set shape of input tensor frame for optimization profile 0 to: MIN=128x3x224x224 OPT=128x3x224x224 MAX=128x3x224x224
+[12/09/2026-03:11:33] [I] Set shape of input tensor mel for optimization profile 0 to: MIN=128x1x128x128 OPT=128x1x128x128 MAX=128x1x128x128
+[12/09/2026-03:11:33] [W] [TRT] Calibrator is not being used. Users must provide dynamic range for all tensors that are not Int32 or Bool.
+[12/09/2026-03:11:33] [I] [TRT] Local timing cache in use. Profiling results in this builder pass will not be stored.
+[12/09/2026-03:20:36] [I] [TRT] Detected 2 inputs and 1 output network tensors.
+[12/09/2026-03:20:41] [I] [TRT] Total Host Persistent Memory: 200992
+[12/09/2026-03:20:41] [I] [TRT] Total Device Persistent Memory: 0
+[12/09/2026-03:20:41] [I] [TRT] Total Scratch Memory: 1027604480
+[12/09/2026-03:20:41] [I] [TRT] [BlockAssignment] Started assigning block shifts. This will take 181 steps to complete.
+[12/09/2026-03:20:41] [I] [TRT] [BlockAssignment] Algorithm ShiftNTopDown took 4.69135ms to assign 4 blocks to 181 nodes requiring 1335885824 bytes.
+[12/09/2026-03:20:41] [I] [TRT] Total Activation Memory: 1335885824
+[12/09/2026-03:20:41] [I] [TRT] Total Weights Memory: 174975364
+[12/09/2026-03:20:41] [I] [TRT] Engine generation completed in 547.381 seconds.
+[12/09/2026-03:20:41] [I] [TRT] [MemUsageStats] Peak memory usage of TRT CPU/GPU memory allocators: CPU 88 MiB, GPU 2552 MiB
+[12/09/2026-03:20:41] [I] [TRT] [MemUsageStats] Peak memory usage during Engine building and serialization: CPU: 4369 MiB
+[12/09/2026-03:20:41] [I] Engine built in 548.103 sec.
+[12/09/2026-03:20:41] [I] Created engine with size: 169.969 MiB
+[12/09/2026-03:20:41] [I] [TRT] Loaded engine size: 169 MiB
+[12/09/2026-03:20:41] [I] Engine deserialized in 0.111789 sec.
+[12/09/2026-03:20:42] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +1274, now: CPU 0, GPU 1440 (MiB)
+[12/09/2026-03:20:42] [I] Setting persistentCacheLimit to 0 bytes.
+[12/09/2026-03:20:42] [I] Created execution context with device memory size: 1274 MiB
+[12/09/2026-03:20:42] [I] Using random values for input frame
+[12/09/2026-03:20:42] [I] Input binding for frame with dimensions 128x3x224x224 is created.
+[12/09/2026-03:20:42] [I] Using random values for input mel
+[12/09/2026-03:20:42] [I] Input binding for mel with dimensions 128x1x128x128 is created.
+[12/09/2026-03:20:42] [I] Output binding for logits with dimensions 128x4 is created.
+[12/09/2026-03:20:42] [I] Starting inference
+[12/09/2026-03:20:50] [I] Warmup completed 1 queries over 200 ms
+[12/09/2026-03:20:50] [I] Timing trace has 10 queries over 7.90896 s
+[12/09/2026-03:20:50] [I] 
+[12/09/2026-03:20:50] [I] === Trace details ===
+[12/09/2026-03:20:50] [I] Trace averages of 10 runs:
+[12/09/2026-03:20:50] [I] Average on 10 runs - GPU latency: 718.987 ms - Host latency: 723.962 ms (enqueue 3.54095 ms)
+[12/09/2026-03:20:50] [I] 
+[12/09/2026-03:20:50] [I] === Performance summary ===
+[12/09/2026-03:20:50] [I] Throughput: 1.26439 qps
+[12/09/2026-03:20:50] [I] Latency: min = 723.051 ms, max = 725.548 ms, mean = 723.962 ms, median = 723.82 ms, percentile(90%) = 724.583 ms, percentile(95%) = 725.548 ms, percentile(99%) = 725.548 ms
+[12/09/2026-03:20:50] [I] Enqueue Time: min = 2.96681 ms, max = 4.08783 ms, mean = 3.54095 ms, median = 3.53778 ms, percentile(90%) = 4.03223 ms, percentile(95%) = 4.08783 ms, percentile(99%) = 4.08783 ms
+[12/09/2026-03:20:50] [I] H2D Latency: min = 4.68945 ms, max = 7.12 ms, mean = 4.97063 ms, median = 4.72736 ms, percentile(90%) = 4.77856 ms, percentile(95%) = 7.12 ms, percentile(99%) = 7.12 ms
+[12/09/2026-03:20:50] [I] GPU Compute Time: min = 718.325 ms, max = 719.823 ms, mean = 718.987 ms, median = 718.953 ms, percentile(90%) = 719.812 ms, percentile(95%) = 719.823 ms, percentile(99%) = 719.823 ms
+[12/09/2026-03:20:50] [I] D2H Latency: min = 0.00292969 ms, max = 0.00683594 ms, mean = 0.00479736 ms, median = 0.00463867 ms, percentile(90%) = 0.00585938 ms, percentile(95%) = 0.00683594 ms, percentile(99%) = 0.00683594 ms
+[12/09/2026-03:20:50] [I] Total Host Walltime: 7.90896 s
+[12/09/2026-03:20:50] [I] Total GPU Compute Time: 7.18987 s
+[12/09/2026-03:20:50] [I] Explanations of the performance metrics are printed in the verbose logs.
+[12/09/2026-03:20:50] [I] 
+&&&& PASSED TensorRT.trtexec [TensorRT v100300] # /usr/src/tensorrt/bin/trtexec --onnx=jetson_pack/onnx/teacher_convnext_base.onnx --saveEngine=jetson_results/teacher_convnext_base_int8_b128.engine --minShapes=frame:128x3x224x224,mel:128x1x128x128 --optShapes=frame:128x3x224x224,mel:128x1x128x128 --maxShapes=frame:128x3x224x224,mel:128x1x128x128 --int8 --fp16
