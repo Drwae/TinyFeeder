@@ -85,7 +85,11 @@ python scripts/paper_tables.py --run runs/avffia --jetson runs/avffia/jetson_ben
 Section 4.6 of the article repeats the five-fold session-level cross-validation with unchanged code (commit
 `03f022f`, `configs/avffia_md.yaml`) on the complete release: all four Zenodo records, 27,067 paired clips from 164
 recording sessions. Folds 0, 1 and 3 were completed (99 sessions, 16,524 test clips); folds 2 and 4 did not complete
-within the 12-h limit of the cloud GPU jobs and are not reported. `runs/cv_full` holds, per completed fold and variant
+within the 12-h limit of the cloud GPU jobs and are not reported. Folds 2 and 4 were completed after the revision
+was submitted (December 2026, unchanged code and configuration); they are not part of the article's Section 4.6. For
+the deployed model (`no_kd`), `runs/cv_full/no_kd_session_counts_all_folds.csv` gives, for all 164 sessions and all
+five folds, the held-out fold and the expert and predicted clip counts per class; it is the input of the meal-ahead
+forecasting study of Alnemari et al. (FeedForecast). `runs/cv_full` holds, per completed fold and variant
 (`shared`, `full`, `no_kd`, `no_md`), the configuration, the session splits, the stage summaries, the pipeline log
 and the test-set predictions of every model (`predictions/*.npz`: true label `y`, prediction `p`, class
 probabilities `prob`, session `unit`); `folds.json` and `sessions.csv` give the fold assignment and the session index
