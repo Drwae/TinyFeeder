@@ -34,10 +34,10 @@ authors:
     affiliation: "Jadara University, Jordan; VSB - Technical University of Ostrava, Czech Republic"
 preferred-citation:
   type: article
-  title: "Tiny Feeder: Hardware-Aware Neural Architecture Search for Ultra-Lightweight Fish Feeding Intensity Recognition on Edge Devices"
+  title: "Compact audio visual fish feeding intensity recognition for edge devices under session level cross validation"
   journal: "Scientific Reports"
   year: 2026
-  status: in-press
+  status: submitted
   authors:
     - family-names: Elmessery
       given-names: Wael M.
